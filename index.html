@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#21035f">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#07080d">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Ali Al Qahtani</title>
@@ -21,347 +21,395 @@
 <meta name="twitter:description" content="Project manager for national government platforms in Qatar. Templates, guides and work.">
 <meta name="twitter:image" content="https://ali-qht.com/assets/og-image.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%2307080d'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='-apple-system,Helvetica,Arial' font-weight='700' font-size='30' fill='white'>AQ</text></svg>">
-<style>
-@font-face{font-family:"Baloo 2";src:url(assets/baloo-2.woff2) format("woff2");font-weight:400 800;font-display:swap}
-@font-face{font-family:Nunito;src:url(assets/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
-:root{color-scheme:dark;--deep:#14013f;--night:#21035f;--mid:#3a0aa0;--ground:#5235db;--gold:#ffc83d;--teal:#1fc7b2;--pink:#ff8fb8;--ink:#23046b;--gut:clamp(20px,4vw,64px);--pop:cubic-bezier(.3,1.6,.5,1);--head:"Baloo 2",Nunito,sans-serif}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:60px}
-body{margin:0;background:var(--night);color:#fff;font:500 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p{margin:0}a{color:inherit}img,svg{display:block}
-h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.06;letter-spacing:-.01em;text-wrap:balance}
-h2{font-size:clamp(34px,4.6vw,56px);text-shadow:0 6px 22px rgba(20,1,63,.35)}
-.sub{font-size:clamp(17px,1.5vw,20px);font-weight:600;max-width:34em;margin:12px auto 0;text-wrap:balance}
-section{position:relative}
-.in{max-width:1180px;margin:auto;padding:0 var(--gut);position:relative;z-index:2}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:4px 26px 0;border-radius:21px;font:800 18px/1 var(--head);text-decoration:none;color:var(--ink);background:linear-gradient(#ffd866,#f9b91f);box-shadow:0 6px 0 #bd8208,0 18px 30px -8px rgba(15,0,50,.5);transition:transform .12s,box-shadow .12s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 #bd8208,0 22px 34px -8px rgba(15,0,50,.5)}
-.btn:active{transform:translateY(5px);box-shadow:0 1px 0 #bd8208,0 6px 12px -4px rgba(15,0,50,.5)}
-.btn.alt{color:#fff;background:#3d0ba6;box-shadow:inset 0 0 0 2px rgba(255,255,255,.25),0 6px 0 #22046a}
-.tag{display:inline-block;background:#fff;color:#4a10cf;border-radius:13px;padding:8px 15px 5px;font:800 19px/1.15 var(--head);box-shadow:0 4px 0 #bfb2f5}
-:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
-.pop{transition:opacity .4s,transform .7s var(--pop)}
-.js .pop:not(.go){opacity:0;transform:translateY(22px) scale(.88)}
-.fly{position:absolute;z-index:3;width:7px;height:7px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 12px 5px rgba(255,205,90,.5);pointer-events:none;animation:drift 9s ease-in-out infinite alternate,glow 3s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate(var(--x),var(--y))}}@keyframes glow{from{opacity:.25}}
-@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.6deg)}}
-@keyframes bob{from{transform:translateY(-5px)}to{transform:translateY(6px)}}
-@keyframes flap{from{transform:rotate(-12deg)}to{transform:rotate(26deg)}}
-@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
-@keyframes twinkle{from{opacity:.15}}
-.palm{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
-.wl,.wr{transform-box:fill-box;animation:flap .7s ease-in-out infinite alternate}.wl{transform-origin:100% 20%}.wr{transform-origin:0 20%;animation-name:flapr}
-@keyframes flapr{from{transform:rotate(12deg)}to{transform:rotate(-26deg)}}
-.lid{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
-.star{animation:twinkle 2.6s ease-in-out infinite alternate}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<script>document.documentElement.classList.add("js")</script>
 
-<!-- Reusable drawings -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <symbol id="palm" viewBox="0 0 120 190"><path d="M56 188c2-50-4-84 4-122l9 1c-6 40-2 76-1 121z" fill="var(--t,#1b0552)"/><g fill="var(--l,#1f7f9c)"><path d="M62 68C44 40 20 36 4 54c20-6 38 0 58 14z"/><path d="M62 68C40 56 14 66 10 94c14-18 30-24 52-26z"/><path d="M62 68C60 36 42 18 20 18c18 10 30 26 42 50z"/><path d="M62 68C66 34 84 18 104 20 88 30 76 44 62 68z"/><path d="M62 68c20-28 44-30 56-12-18-6-36 0-56 12z"/><path d="M62 68c24-10 46 0 50 28-14-18-28-26-50-28z"/></g><g fill="#ffb84a"><circle cx="56" cy="76" r="4"/><circle cx="64" cy="79" r="4"/><circle cx="70" cy="74" r="4"/></g></symbol>
-  <symbol id="flower" viewBox="0 0 20 34"><path d="M10 14v19" stroke="#2fd0b5" stroke-width="2.4"/><g fill="var(--c,#ff8fb8)"><circle cx="10" cy="5" r="4"/><circle cx="5" cy="10" r="4"/><circle cx="15" cy="10" r="4"/><circle cx="10" cy="14" r="4"/></g><circle cx="10" cy="9.5" r="2.8" fill="#fff3c4"/></symbol>
-  <symbol id="dhow" viewBox="0 0 150 130"><path d="M70 8 18 88h58z" fill="#f4efff"/><path d="M70 8 50 88h26z" fill="#cfc2ff"/><path d="m84 34 40 54H84z" fill="#ffc83d"/><path d="M78 4v92" stroke="#5a2b12" stroke-width="5" stroke-linecap="round"/><path d="M4 84c8 28 28 40 70 40s58-14 72-46c-18 14-40 18-70 18S22 96 4 84z" fill="#8f4a22"/><path d="M9 94c24 10 44 13 67 13s42-4 62-13" fill="none" stroke="#ffc98a" stroke-width="4"/></symbol>
-  <symbol id="falcon" viewBox="0 0 150 150">
-    <g class="wl"><path d="M44 72C22 62 8 76 4 98c14-4 18 0 22 8 8-6 14-4 20 4z" fill="#7a4a2c"/></g>
-    <g class="wr"><path d="M106 72c22-10 36 4 40 26-14-4-18 0-22 8-8-6-14-4-20 4z" fill="#7a4a2c"/></g>
-    <path d="m58 128-6 18h46l-6-18z" fill="#5d351d"/>
-    <path d="M75 14c32 0 44 26 44 60 0 40-18 62-44 62S31 114 31 74c0-34 12-60 44-60z" fill="#a0673e"/>
-    <path d="M75 58c22 0 32 16 32 36 0 26-14 38-32 38S43 120 43 94c0-20 10-36 32-36z" fill="#fff0d6"/>
-    <g fill="#c98d5c"><circle cx="64" cy="98" r="3"/><circle cx="76" cy="104" r="3"/><circle cx="88" cy="98" r="3"/><circle cx="70" cy="114" r="3"/><circle cx="82" cy="115" r="3"/></g>
-    <path d="M36 82c24 14 54 14 78 0l2 11c-26 13-56 13-82 0z" fill="#b31f4c"/><path d="m98 90 14 24-11 2-11-23z" fill="#b31f4c"/>
-    <path d="M34 62c0-12 10-18 22-18 10 0 14 6 19 6s9-6 19-6c12 0 22 6 22 18 0 14-12 24-22 24-8 0-14-6-19-6s-11 6-19 6c-10 0-22-10-22-24z" fill="#fff0d6"/>
-    <path d="M44 56c-4 10-4 20 2 29 7-5 11-15 11-25zM106 56c4 10 4 20-2 29-7-5-11-15-11-25z" fill="#4a2815"/>
-    <g class="lid"><circle cx="55" cy="54" r="11.5" fill="#ffc83d"/><circle cx="95" cy="54" r="11.5" fill="#ffc83d"/><circle cx="56" cy="54" r="8.5" fill="#1d0358"/><circle cx="94" cy="54" r="8.5" fill="#1d0358"/><circle cx="59" cy="51" r="3" fill="#fff"/><circle cx="97" cy="51" r="3" fill="#fff"/></g>
-    <path d="M41 45c6-8 18-8 27 1M109 45c-6-8-18-8-27 1" stroke="#4a2815" stroke-width="6" stroke-linecap="round" fill="none"/>
-    <path d="M65 57c4-5 16-5 20 0 2 8-2 12-6 14 0 5-2 8-4 10-2-2-4-5-4-10-4-2-8-6-6-14z" fill="#ffb51f"/><path d="M71 71c2 2 6 2 8 0 0 5-2 8-4 10-2-2-4-5-4-10z" fill="#3b2110"/><path d="M71 60h.1M79 60h.1" stroke="#8a5200" stroke-width="3" stroke-linecap="round"/>
-    <path d="M60 136v8m6-8v8m18-8v8m6-8v8" stroke="#ffc83d" stroke-width="4" stroke-linecap="round"/>
-  </symbol>
-  <symbol id="city" viewBox="0 0 900 230"><path d="M0 230V150h34v-30h30v110h10V96h40v134h8V70l16-18 16 18v160h14V120h44v110h10V88c0-34 46-34 46 0v142h14V40h16V18h6v22h16v190h10V108c-6-30-8-50-4-74h44c4 24 2 44-4 74v122h14V60c0-44 44-60 44-60s2 8 2 60v170h14V92h50v138h10V56l22-16 22 16v174h12V126h42v104h10V80h36v150h12V110c0-26 40-26 40 0v120h12V70h18V50h8v20h18v160h12V140h40v90h10v-64h46v64z"/></symbol>
-</defs></svg>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
-<style>
-.nav{position:fixed;z-index:20;inset:0 0 auto;transition:background .3s}
-.nav.solid{background:rgba(33,3,95,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-.nav div{max-width:1280px;margin:auto;display:flex;align-items:center;gap:6px;padding:12px var(--gut)}
-.logo{display:flex;align-items:center;gap:10px;margin-right:auto;font:800 25px/1 var(--head);text-decoration:none}
-.logo span{width:42px;height:42px;border-radius:13px;background:#fff;overflow:hidden}.logo svg{width:42px;height:42px;translate:0 3px}
-.nav .l{font-weight:800;font-size:15.5px;text-decoration:none;padding:11px 15px;border-radius:99px;transition:background .2s}
-.nav .l:hover,.nav .l.on{background:rgba(255,255,255,.14)}
-.nav .btn{min-height:46px;font-size:16px;padding:3px 18px 0;border-radius:15px;margin-left:10px;box-shadow:0 4px 0 #bd8208}
-.dock{display:none}
-@media(max-width:800px){
- .nav .l{display:none}
- .dock{position:fixed;z-index:20;bottom:max(12px,env(safe-area-inset-bottom));left:14px;right:14px;max-width:430px;margin:auto;display:flex;padding:6px;border-radius:25px;background:rgba(28,2,84,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:inset 0 0 0 2px rgba(255,255,255,.16),0 12px 30px rgba(10,0,40,.5)}
- .dock a{flex:1;display:grid;place-items:center;min-height:48px;border-radius:19px;font:800 14.5px/1 var(--head);padding-top:3px;text-decoration:none}
- .dock a.on{background:linear-gradient(#ffd866,#f9b91f);color:var(--ink)}
-}
-</style>
-<header class="nav" id="nav"><div>
-  <a class="logo" href="#home"><span><svg viewBox="28 8 94 94" aria-hidden="true"><use href="#falcon" width="150" height="150"/></svg></span>Ali</a>
-  <a class="l" href="#work">Work</a><a class="l" href="#journey">Journey</a><a class="l" href="#library">Library</a><a class="l" href="#about">About</a>
-  <a class="btn" href="#contact">Say hello</a>
-</div></header>
-<nav class="dock" id="dock" aria-label="Sections"><a href="#work">Work</a><a href="#journey">Journey</a><a href="#library">Library</a><a href="#about">About</a></nav>
+<!-- Animated background -->
+<div class="bg" aria-hidden="true">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
+</div>
+<div class="grid-lines" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Desktop navigation -->
+<nav class="topnav glass" id="topnav" aria-label="Main">
+  <a href="#home" class="brand" data-nav="home"><img src="assets/avatar.webp" alt=""><span>Ali</span></a>
+  <span class="pill" id="pill"></span>
+  <a href="#home" data-nav="home">Home</a>
+  <a href="#library" data-nav="library">Library</a>
+  <a href="#work" data-nav="work">Work</a>
+  <a href="#about" data-nav="about">About</a>
+  <a href="#contact" data-nav="contact">Contact</a>
+</nav>
 
 <main>
-<style>
-.hero{min-height:max(100svh,700px);overflow:hidden;background:linear-gradient(#21035f,#3d08ac 48%,#5a1ae0);display:grid}
-.sky,.land{position:absolute;left:0;width:100%;pointer-events:none}
-.sky{inset:0;height:100%}
-.land{overflow:visible;bottom:0;height:78%;will-change:transform}.land.f{z-index:3;bottom:-1px;height:26%}
-.hero .in{width:100%;max-width:1280px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:88px}
-.hero .say{position:relative;z-index:4;padding-bottom:13vh}
-.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:99px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.18);font-weight:800;font-size:15px}
-.badge svg{width:30px;border-radius:3px}.badge i{width:8px;height:8px;border-radius:50%;background:#3df0d0;margin-left:4px}
-h1{font-size:clamp(44px,6.1vw,86px);margin:18px 0 18px;text-shadow:0 8px 26px rgba(15,0,50,.4)}
-h1 span{display:inline-block}.js h1 span{animation:word .8s var(--pop) both}
-@keyframes word{from{opacity:0;transform:translateY(40px) rotate(4deg) scale(.8)}}
-.hero p{font-size:clamp(18px,1.6vw,22px);line-height:1.5;max-width:26em;font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px}
-.phone{position:relative;width:290px;aspect-ratio:290/610;border-radius:50px;padding:9px;background:#12022f;box-shadow:0 0 0 2px #6d5bd0,0 0 90px 10px rgba(90,170,255,.28),0 40px 70px -20px rgba(10,0,40,.7)}
-.phone .s{position:relative;height:100%;border-radius:42px;overflow:hidden;background:radial-gradient(circle at 100% 0,#4a0fc9 0 34%,transparent 34.5%),#26046f;text-align:center;padding:62px 18px 18px}
-.phone .s::before{content:"";position:absolute;top:12px;left:50%;translate:-50% 0;width:86px;height:25px;border-radius:20px;background:#0b0120}
-.hp{justify-self:center;align-self:end;margin-bottom:-60px;transform:perspective(1100px) rotateY(var(--ry,-9deg)) rotateX(var(--rx,3deg)) rotate(1.5deg);transition:transform .3s ease-out}
-.hp h3{font-size:25px}.hp small{display:block;color:var(--gold);font-weight:800;font-size:14.5px;margin-top:3px}
-.face{width:176px;height:176px;margin:34px auto 0;border-radius:50%;border:8px solid #fff;object-fit:cover;background:#fff;box-shadow:0 16px 30px rgba(10,0,40,.45)}
-.hp .bird{position:absolute;width:104px;right:8px;top:262px;animation:bob 1.6s ease-in-out infinite alternate}
-.bub{position:relative;display:inline-block;margin-top:48px;background:#fff;color:var(--ink);font:800 17px/1.2 var(--head);padding:11px 18px 8px;border-radius:17px}
-.bub::before{content:"";position:absolute;top:-8px;right:26px;border:9px solid transparent;border-top:0;border-bottom-color:#fff}
-@media(max-width:800px){.hero .in{grid-template-columns:1fr;padding-top:96px;gap:34px;align-content:start}.hero .say{padding-bottom:0}.hp{margin-bottom:-190px}.land.f{height:150px}.hero{min-height:0}}
-</style>
-<section class="hero" id="home">
-  <svg class="sky" id="stars" aria-hidden="true"></svg>
-  <svg class="land" data-k=".1" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <circle cx="1230" cy="70" r="120" fill="#fff3c4" opacity=".07"/><circle cx="1230" cy="70" r="76" fill="#fff3c4" opacity=".1"/><path d="M1246 26a46 46 0 1 0 28 66 38 38 0 0 1-28-66z" fill="#fff0bd"/>
-    <use href="#city" x="470" y="175" width="900" height="230" fill="#33089a"/>
-    <path d="M0 400C260 300 430 320 700 390s520 10 740-60v370H0z" fill="#300690"/>
-  </svg>
-  <svg class="land" data-k=".05" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <use class="palm" href="#palm" x="560" y="330" width="88" height="140" style="--l:#22418f"/><use class="palm" href="#palm" x="1330" y="245" width="110" height="170" style="--l:#22418f;animation-delay:-2s"/>
-    <path d="M0 470c240-70 480-30 720 10s500-30 720-100v320H0z" fill="#3b10b4"/>
-    <use class="palm" href="#palm" x="690" y="390" width="84" height="134" style="--l:#2187a8;animation-delay:-1s"/><use class="palm" href="#palm" x="1240" y="350" width="104" height="160" style="--l:#2187a8;animation-delay:-3s"/>
-  </svg>
-  <div class="in">
-    <div class="say">
-      <div class="badge"><svg viewBox="0 0 28 14" aria-hidden="true"><path fill="#8a1538" d="M0 0h28v14H0z"/><path fill="#fff" d="M0 0h8l3 .78-3 .78 3 .77-3 .78 3 .78-3 .78 3 .77-3 .78 3 .78-3 .78 3 .77-3 .78 3 .78-3 .78 3 .77-3 .78 3 .78L8 14H0z"/></svg>Doha, Qatar<i></i>Open to connect</div>
-      <h1 id="h1">I get government entities talking.</h1>
-      <p>I'm Ali Al Qahtani, project manager of Qatar's national correspondence programme. I also share the spreadsheets I build along the way.</p>
-      <div class="cta"><a class="btn" href="#journey">Follow my journey</a><a class="btn alt" href="#library">Free template</a></div>
-    </div>
-    <div class="phone hp" id="hp"><div class="s">
-      <h3>Ali Al Qahtani</h3><small>IT Project Manager</small>
-      <img class="face" src="assets/avatar.webp" alt="Portrait of Ali Al Qahtani" width="176" height="176">
-      <svg class="bird" viewBox="0 0 150 150" aria-hidden="true"><use href="#falcon"/></svg>
-      <span class="bub">Marhaba!</span>
-    </div></div>
-  </div>
-  <svg class="land f" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100C300 20 560 30 800 40s460 10 640 40v120H0z" fill="#5235db"/></svg>
-  <svg aria-hidden="true" style="position:absolute;z-index:4;bottom:26px;left:15%;width:20px"><use href="#flower"/></svg><svg viewBox="0 0 20 34" aria-hidden="true" style="position:absolute;z-index:4;bottom:70px;left:47%;width:18px;--c:#ffc83d"><use href="#flower"/></svg><svg viewBox="0 0 20 34" aria-hidden="true" style="position:absolute;z-index:4;bottom:44px;right:9%;width:20px"><use href="#flower"/></svg>
-</section>
 
-<style>
-.work{background:linear-gradient(#5235db,#2a0580 46%,#4a12cc);padding:clamp(70px,9vw,120px) 0 0;text-align:center;overflow:hidden}
-.five{display:grid;grid-template-columns:1fr 300px 1fr;gap:clamp(24px,5vw,72px);align-items:center;margin-top:52px}
-.call{display:grid;gap:56px}.call.a{text-align:right}.call.b{text-align:left}
-.call p{margin-top:12px;font-size:16.5px;text-wrap:pretty}
-.call div:first-child .tag.g{background:linear-gradient(#ffd866,#f9b91f);color:var(--ink);box-shadow:0 4px 0 #bd8208}
-.mail .s{padding-top:60px}
-.mail h3{font-size:22px}.mail .ent{position:absolute;width:84px;height:84px;border-radius:26px;background:#fff;display:grid;place-items:center;box-shadow:0 6px 0 #bfb2f5}
-.mail .ent svg{width:50px}
-.mail .tr{position:absolute;inset:0;width:100%;height:100%}
-.env{position:absolute;left:0;top:0;width:54px;offset-path:path("M66 160C66 300 206 260 206 400");offset-rotate:0deg;animation:send 4.4s cubic-bezier(.6,0,.3,1) infinite}
-@keyframes send{0%{offset-distance:0;scale:0}12%{scale:1}62%{offset-distance:100%;scale:1}72%,100%{offset-distance:100%;scale:0}}
-.ok{position:absolute;right:26px;bottom:44px;left:26px;background:linear-gradient(#ffd866,#f9b91f);color:var(--ink);border-radius:16px;font:800 17px/1 var(--head);padding:16px 0 12px;box-shadow:0 4px 0 #bd8208;animation:ok 4.4s infinite}
-@keyframes ok{0%,64%{opacity:.25;transform:scale(.94)}74%,94%{opacity:1;transform:scale(1)}100%{opacity:.25;transform:scale(.94)}}
-.work .hill{margin-top:-150px;width:100%;height:260px;position:relative}
-@media(max-width:800px){.five{grid-template-columns:1fr 1fr;gap:34px 18px;align-items:start}.five .phone{grid-column:1/-1;grid-row:1;justify-self:center;width:290px}.call,.call.a,.call.b{gap:32px;text-align:center}.call p{font-size:15.5px}.call .tag{font-size:16.5px;padding:8px 11px 5px}.work .hill{margin-top:-60px;height:160px}}
-</style>
-<section class="work" id="work">
-  <div class="in">
-    <h2 class="pop">What I do all day</h2>
-    <p class="sub pop">I work at Qatar's Ministry of Communications and Information Technology, managing the national programme entities use for official correspondence: Morasalat and Tawasol.</p>
-    <div class="five">
-      <div class="call a">
-        <div class="pop"><h3 class="tag g">Bring entities on board</h3><p>I lead entity onboarding across all integration models.</p></div>
-        <div class="pop"><h3 class="tag">Accept the work</h3><p>I hold delivery acceptance authority and run service reviews with the implementation partner.</p></div>
-      </div>
-      <div class="phone mail" role="img" aria-label="Illustration of a letter travelling from one government building to another"><div class="s">
-        <h3>A letter travels</h3>
-        <svg class="tr" viewBox="0 0 272 592"><path d="M66 180C66 320 206 280 206 420" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-linecap="round" stroke-dasharray=".1 14"/></svg>
-        <span class="ent" style="left:24px;top:118px"><svg viewBox="0 0 50 46"><path d="M25 2 3 15h44z" fill="#4a10cf"/><path d="M7 19h6v16H7zm10 0h6v16h-6zm10 0h6v16h-6zm10 0h6v16h-6zM3 38h44v6H3z" fill="#8f72f2"/></svg></span>
-        <span class="ent" style="right:24px;top:366px"><svg viewBox="0 0 50 46"><path d="M10 4h30v40H10z" fill="#1fc7b2"/><path d="M16 11h6v6h-6zm12 0h6v6h-6zM16 22h6v6h-6zm12 0h6v6h-6zM21 34h8v10h-8z" fill="#fff"/></svg></span>
-        <svg class="env" viewBox="0 0 54 40"><rect width="54" height="40" rx="8" fill="#ffc83d"/><path d="m5 8 22 17L49 8" fill="none" stroke="#a86f00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="ok">Delivered</span>
-      </div></div>
-      <div class="call b">
-        <div class="pop"><h3 class="tag">Run national tenders</h3><p>Requests for Proposal end to end: requirements, vendor evaluation and procurement.</p></div>
-        <div class="pop"><h3 class="tag">Keep projects moving</h3><p>Milestones, risks and executive reporting, from SMS Gateway upgrades to the Government Data Exchange.</p></div>
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="hero-main glass spot reveal">
+      <div class="status-row"><div class="status based"><svg class="flag" viewBox="0 0 28 11" aria-hidden="true"><rect width="28" height="11" fill="#8A1538"/><polygon fill="#fff" points="0,0 8,0 11,0.611 8,1.222 11,1.833 8,2.444 11,3.056 8,3.667 11,4.278 8,4.889 11,5.500 8,6.111 11,6.722 8,7.333 11,7.944 8,8.556 11,9.167 8,9.778 11,10.389 8,11.000 0,11"/></svg>Doha, Qatar<span class="sep"></span><i></i>Open to connect</div></div>
+      <h1><span class="split">Hi, I'm Ali.</span></h1>
+      <p class="role sweep"><span class="grad">IT Project Manager for national government platforms.</span></p>
+      <p class="lead">I manage Qatar's national government-to-government correspondence programme at the Ministry of Communications and Information Technology, and share the templates and guides I build along the way.</p>
+      <div class="cta">
+        <a href="#work" class="btn btn-primary">See my work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#library" class="btn btn-glass">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
+          Browse the library</a>
       </div>
     </div>
-  </div>
-  <svg class="hill" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110C360 0 1060 0 1440 120v141H0z" fill="#5235db"/></svg>
-</section>
 
-<style>
-.trip{background:#5235db;height:420vh}
-.pin{position:sticky;top:0;height:100svh;min-height:600px;overflow:hidden;display:flex;flex-direction:column;text-align:center;padding-top:96px}
-.map{position:relative;flex:1;width:100%;max-width:1080px;margin:8px auto 24px}
-.map>svg.road{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.stop{position:absolute;width:0;height:0}
-.stone{position:absolute;left:-36px;top:-36px;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#6a3df5;box-shadow:0 7px 0 #2b0590;font:800 27px/1 var(--head);padding-top:5px;transition:background .4s,box-shadow .4s,scale .5s var(--pop)}
-.stop.now .stone{background:linear-gradient(#ffd866,#f9b91f);color:var(--ink);box-shadow:0 7px 0 #bd8208,0 0 40px 10px rgba(255,200,61,.4);scale:1.1}
-.stop.done .stone{background:var(--teal);box-shadow:0 7px 0 #0b8a7a}
-.note{position:absolute;top:-44px;width:270px;transition:opacity .4s,transform .6s var(--pop)}
-.stop.r .note{left:62px;text-align:left}.stop.l .note{right:62px;text-align:right}
-.js .stop:not(.now):not(.done) .note{opacity:0;transform:scale(.8)}
-.note p{font-size:15px;line-height:1.4;margin-top:9px}
-.walker{position:absolute;left:-58px;top:-128px;width:116px;filter:drop-shadow(0 14px 10px rgba(20,0,70,.35));will-change:transform}
-.walker svg{width:100%;animation:bob .8s ease-in-out infinite alternate}
-@media(max-width:800px){.pin{padding-top:86px}.map{margin-bottom:104px}.note{width:min(220px,55vw);top:-34px}.stop .note p{font-size:13.5px;line-height:1.32;margin-top:7px}.stop .tag{font-size:16px;padding:7px 11px 4px}.stop.r .note,.stop.l .note{left:44px;right:auto;text-align:left}.stone{left:-26px;top:-26px;width:52px;height:52px;font-size:21px}.walker{width:78px;left:-39px;top:-84px}.trip .sub{display:none}}
-</style>
-<section class="trip" id="journey"><div class="pin" id="pin">
-  <div class="in"><h2>How I got here</h2><p class="sub">From a computer science degree to a national programme.</p></div>
-  <div class="map" id="map">
-    <svg class="road" aria-hidden="true"><path id="r1" fill="none" stroke="#6f55ea" stroke-width="34" stroke-linecap="round"/><path id="r2" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="6" stroke-linecap="round" stroke-dasharray=".1 17"/></svg>
-    <div class="walker" id="walker"><svg viewBox="0 0 150 150" aria-hidden="true"><use href="#falcon"/></svg></div>
-  </div>
-</div></section>
-
-<style>
-.lib{background:linear-gradient(#5235db,#2a0580 70%,#1d0358);padding:clamp(60px,8vw,110px) 0 clamp(200px,24vw,330px);overflow:hidden}
-.lib .in{display:grid;grid-template-columns:1.25fr .95fr;gap:clamp(30px,5vw,72px);align-items:center}
-.lap{perspective:1400px}
-.lap a{display:block;border-radius:24px;padding:12px;background:#12022f;box-shadow:0 0 0 2px #6d5bd0,0 0 90px 6px rgba(90,170,255,.25),0 40px 60px -20px rgba(10,0,40,.7);transform:rotateY(11deg) rotateX(4deg) rotate(-2deg);transition:transform .7s var(--pop)}
-.lap a:hover{transform:none}.lap img{width:100%;height:auto;border-radius:13px}
-.lap small{display:block;margin-top:26px;color:#cfc5ff;font-size:14px}
-.lib p{margin:16px 0 26px;font-size:18px}
-.soon{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-weight:700;font-size:15px}
-.soon b{width:100%;font:800 18px/1 var(--head)}.soon span{padding:8px 15px;border-radius:99px;background:rgba(255,255,255,.12)}
-.sea{position:absolute;bottom:0;left:0;width:100%;height:clamp(170px,20vw,280px)}
-.sail{position:absolute;bottom:clamp(64px,8vw,120px);left:0;width:clamp(92px,10vw,140px);animation:sail 46s linear infinite}.sail svg{width:100%;animation:rock 3s ease-in-out infinite alternate;transform-origin:50% 90%}
-@keyframes sail{from{transform:translateX(-160px)}to{transform:translateX(102vw)}}@keyframes rock{from{transform:rotate(-4deg)}to{transform:rotate(4deg) translateY(4px)}}
-.wave{animation:wave 6s ease-in-out infinite alternate}@keyframes wave{from{transform:translateX(-40px)}to{transform:translateX(40px)}}
-@media(max-width:800px){.lib .in{grid-template-columns:1fr}}
-</style>
-<section class="lib" id="library">
-  <div class="in">
-    <div class="lap pop"><a href="finance-master-sheet.html" aria-label="See the finance template"><img src="assets/templates/finance-dashboard.webp" width="1859" height="703" alt="Spreadsheet dashboard with charts for cash flow, net worth, budget and investments"></a><small>All numbers in the picture are made up.</small></div>
-    <div>
-      <h2 class="pop">My money map. Yours for free.</h2>
-      <p>One Excel file for your budget, bank accounts, investments, debts and net worth, with a dashboard that turns it all into charts.</p>
-      <a class="btn" href="finance-master-sheet.html">Get the template</a>
-      <div class="soon"><b>Coming soon</b><span>Travel planner</span><span>Investing for beginners in the Gulf</span><span>Project management basics</span></div>
+    <div class="hero-card glass reveal">
+      <div class="hero-photo">
+        <img class="scene" src="assets/harbor.webp" alt="Illustration of dhows in Doha harbour with the city skyline">
+        <div class="portrait">
+          <img src="assets/avatar.webp" alt="Ali Al Qahtani">
+        </div>
+      </div>
+      <div class="hero-id glass">
+        <div><strong>Ali Al Qahtani</strong><small>IT Project Manager · Ministry of Communications and Information Technology</small></div>
+        <a class="li-btn" href="https://www.linkedin.com/in/ali-qht/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="yearsAt" data-since="2024-07">0</b><span>Years at MCIT</span></div>
+        <div class="stat"><b>1st</b><span>Class Honours</span></div>
+        <div class="stat"><b data-count="10">0</b><span>Certifications</span></div>
+      </div>
     </div>
-  </div>
-  <svg class="sea" viewBox="0 0 1440 280" preserveAspectRatio="none" aria-hidden="true"><path class="wave" d="M-60 90q45-26 90 0t90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0v200H-60z" fill="#2350b8"/></svg>
-  <div class="sail"><svg viewBox="0 0 150 130" aria-hidden="true"><use href="#dhow"/></svg></div>
-  <svg class="sea" viewBox="0 0 1440 280" preserveAspectRatio="none" aria-hidden="true"><path class="wave" style="animation-delay:-3s" d="M-60 170q45-30 90 0t90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0 90 0v120H-60z" fill="#1a3d9c"/></svg>
-</section>
+  </section>
 
-<style>
-.abt{background:linear-gradient(#1a3d9c,#3a0aa0 34%,#5235db);padding:clamp(60px,8vw,110px) 0 clamp(90px,10vw,150px);text-align:center}
-.abt .lead{font-size:clamp(19px,1.9vw,24px);line-height:1.5;font-weight:600;max-width:34em;margin:18px auto 0;text-wrap:pretty}
-.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:11px;margin:26px auto 0;max-width:960px}
-.pills button{min-height:48px;padding:5px 19px 2px;border:0;border-radius:99px;color:#fff;background:rgba(255,255,255,.13);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.2);font:800 16px/1.2 var(--head);cursor:pointer;transition:scale .3s var(--pop),background .2s}
-.pills button:hover{scale:1.05}.pills button[aria-pressed=true]{background:#fff;color:var(--ink)}
-.cert{max-width:620px;margin:22px auto 0;background:#fff;color:var(--ink);border-radius:28px;padding:26px 30px 22px;box-shadow:0 8px 0 #bfb2f5;min-height:128px;display:grid;align-content:center;gap:6px}
-.cert b{font:800 23px/1.15 var(--head)}.cert span{font-weight:700;color:#6a4fb8}
-.cert.hit{animation:hit .5s var(--pop)}@keyframes hit{from{transform:scale(.93)}}
-.h3{font-size:clamp(26px,2.8vw,34px);margin-top:72px}
-.kit{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;text-align:left;margin-top:72px}.kit p{margin-top:13px;font-weight:600}
-@media(max-width:800px){.kit{grid-template-columns:1fr;gap:26px}.pills button{font-size:15px;padding:5px 15px 2px}}
-</style>
-<section class="abt" id="about"><div class="in">
-  <h2 class="pop">Between technology and people</h2>
-  <p class="lead">I turn technical requirements into plans that government entities can act on. Outside work, I'm into long-term investing, motion design, and building tools that keep my life organized.</p>
-  <div class="kit">
-    <div class="pop"><h3 class="tag">Managing</h3><p>Project coordination, stakeholders, Requests for Proposal and risk assessment</p></div>
-    <div class="pop"><h3 class="tag">Technical</h3><p>Google Cloud, generative AI, data analytics, spreadsheets, Python, JavaScript, React, Node.js, SQL, HTML, CSS and After Effects</p></div>
-    <div class="pop"><h3 class="tag">Languages</h3><p>Bilingual, Arabic and English</p></div>
-  </div>
-  <h3 class="h3">10 certifications. Tap one.</h3>
-  <div class="pills" id="pills"></div>
-  <div class="cert" id="cert" aria-live="polite"></div>
-</div></section>
+  <!-- ============ LIBRARY ============ -->
+  <section id="library">
+    <div class="lib-head reveal">
+      <div>
+        <div class="eyebrow">Library</div>
+        <h2 class="title">Templates &amp; guides</h2>
+        <p class="sub">Spreadsheets and write-ups I've built for myself, cleaned up so anyone can use them.</p>
+      </div>
+      <div class="seg glass" id="seg">
+        <span class="knob" id="knob"></span>
+        <button class="on" data-filter="all">All</button>
+        <button data-filter="template">Templates</button>
+        <button data-filter="guide">Guides</button>
+      </div>
+    </div>
+    <div class="lib-grid" id="libGrid"></div>
+  </section>
 
-<style>
-.end{background:linear-gradient(#5235db,#2a0580 62%,#14013f);overflow:hidden;padding-top:110px}
-.end .in{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding-bottom:clamp(190px,22vw,300px)}
-.end p{font-size:19px;font-weight:600;margin:12px 0 26px;max-width:27em}
-.end .bird{width:clamp(150px,20vw,250px);animation:bob 1.7s ease-in-out infinite alternate}
-.end .land{height:clamp(220px,28vw,400px);bottom:0}
-.foot{position:relative;z-index:3;background:#14013f;text-align:center;padding:10px 20px 34px;font-size:15px;color:#cfc5ff;overflow:hidden}
-.foot b{display:block;font:800 clamp(64px,14.6vw,220px)/.95 var(--head);letter-spacing:-.04em;background:linear-gradient(#5b2be0,#1b0353);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;padding-top:.08em}
-@media(max-width:800px){.end .in{grid-template-columns:1fr}.end .bird{order:-1}.foot{padding-bottom:100px}}
-</style>
-<section class="end" id="contact">
-  <div class="in">
-    <div><h2 class="pop">Send me a letter.<br>I'll make sure it arrives.</h2>
-      <p>A question about a template, an idea to share, or just to connect: ali.qahtani@proton.me</p>
-      <div class="cta"><a class="btn" href="mailto:ali.qahtani@proton.me">Email me</a><a class="btn alt" href="https://www.linkedin.com/in/ali-qht/" target="_blank" rel="noopener">LinkedIn</a></div></div>
-    <svg class="bird" viewBox="0 0 150 150" aria-hidden="true"><use href="#falcon"/></svg>
-  </div>
-  <svg class="land" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#city" x="260" y="60" width="900" height="230" fill="#2c0a8a"/><path d="M0 270c300-70 560-40 800-10s460 0 640-50v190H0z" fill="#220566"/><use class="palm" href="#palm" x="90" y="130" width="100" height="160" style="--l:#2187a8"/><use class="palm" href="#palm" x="1230" y="100" width="110" height="170" style="--l:#2187a8;animation-delay:-2s"/><path d="M0 330c340-50 900-60 1440 0v70H0z" fill="#14013f"/></svg>
-</section>
-<footer class="foot"><b aria-hidden="true">ali qahtani</b>© <span id="year">2026</span> Ali Al Qahtani, Doha, Qatar</footer>
+  <!-- ============ WORK ============ -->
+  <section id="work">
+    <div class="reveal" style="margin-bottom:28px">
+      <div class="eyebrow">Work</div>
+      <h2 class="title">Experience &amp; education</h2>
+      <p class="sub">Leading national government programmes between ministries, vendors and delivery partners.</p>
+    </div>
+
+    <div class="bento">
+      <article class="card glass spot span-4 reveal">
+        <div class="when">Jul 2024 — Present</div>
+        <h3 style="margin-top:8px">IT Project Manager</h3>
+        <div style="color:var(--faint);font-size:.8rem;margin-top:2px">Official title: Systems and Applications Programmer</div>
+        <div class="org">Ministry of Communications and Information Technology</div>
+        <ul>
+          <li>Project manager for Qatar's national government-to-government correspondence programme (Morasalat and Tawasol). I lead entity onboarding across all integration models, hold delivery acceptance authority under the programme's framework agreement, and run service reviews with the implementation partner.</li>
+          <li>Manage national Requests for Proposal end to end: requirements, vendor evaluation and procurement.</li>
+          <li>Coordinate stakeholders across ministries and external delivery partners.</li>
+          <li>Tracked milestones, risks and executive reporting for national infrastructure projects, including SMS Gateway upgrades. Coordinated inter-agency meetings for the Government Data Exchange and resolved API and data throughput issues across server environments.</li>
+        </ul>
+      </article>
+
+      <article class="card glass spot span-2 honours reveal">
+        <div class="when">Sep 2020 — Jul 2024</div>
+        <div>
+          <div class="big-num grad">1st</div>
+          <div style="font-weight:600;margin-top:6px">Class Honours</div>
+        </div>
+        <div>
+          <h3 style="font-size:1rem">Bachelor of Science in Computer Science</h3>
+          <div style="color:var(--muted);font-size:.88rem">Liverpool John Moores University</div>
+        </div>
+      </article>
+
+      <article class="card glass spot span-6 reveal">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap">
+          <div class="when">Licenses &amp; certifications</div>
+          <span class="chip">10 total</span>
+        </div>
+        <div class="certs cert-grid" style="margin-top:14px">
+          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#ffcc6b,#ff8a3d)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Self-Management and Work Organization</b><span>Civil Service and Government Development Bureau · Nov 2026</span></div></div>
+          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#6cb4ff,#2f6bff)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M6 12l3-3 2 2 4-4"/></svg></div><div><b>Information Technology Service Management and Monitoring Tools</b><span>Qatar Digital Academy · Jun 2026</span></div></div>
+          <div class="cert"><div class="g"><svg viewBox="0 0 24 24"><path fill="#F25022" d="M2 2h9.5v9.5H2z"/><path fill="#7FBA00" d="M12.5 2H22v9.5h-9.5z"/><path fill="#00A4EF" d="M2 12.5h9.5V22H2z"/><path fill="#FFB900" d="M12.5 12.5H22V22h-9.5z"/></svg></div><div><b>Microsoft Copilot Studio: Create Agents (PL-7008)</b><span>TeKnowledge · Jun 2026</span></div></div>
+          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#b693ff,#6b4dff)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div><div><b>Operations Core Processes</b><span>Qatar Digital Academy · Jun 2026</span></div></div>
+          <div class="cert"><div class="g"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.4-.2-2H12v3.8h6c-.1 1-.8 2.5-2.3 3.5l3.6 2.8c2.1-2 3.3-4.9 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-.9.6-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5l-3.7 2.9C3.9 20.6 7.6 23 12 23z"/><path fill="#FBBC05" d="M5.8 14.1c-.2-.6-.4-1.3-.4-2.1s.1-1.4.3-2.1L2 7.1C1.4 8.6 1 10.3 1 12s.4 3.4 1.1 4.9l3.7-2.8z"/><path fill="#EA4335" d="M12 5.4c2 0 3.4.9 4.2 1.6l3.1-3C17.5 2.1 15 1 12 1 7.6 1 3.9 3.4 2.1 7.1l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div><div><b>Foundations of User Experience Design</b><span>Google · Mar 2026</span></div></div>
+          <div class="cert"><div class="g"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.4-.2-2H12v3.8h6c-.1 1-.8 2.5-2.3 3.5l3.6 2.8c2.1-2 3.3-4.9 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-.9.6-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5l-3.7 2.9C3.9 20.6 7.6 23 12 23z"/><path fill="#FBBC05" d="M5.8 14.1c-.2-.6-.4-1.3-.4-2.1s.1-1.4.3-2.1L2 7.1C1.4 8.6 1 10.3 1 12s.4 3.4 1.1 4.9l3.7-2.8z"/><path fill="#EA4335" d="M12 5.4c2 0 3.4.9 4.2 1.6l3.1-3C17.5 2.1 15 1 12 1 7.6 1 3.9 3.4 2.1 7.1l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div><div><b>Foundations of Project Management</b><span>Google · Jan 2026</span></div></div>
+          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#ff8bbd,#ff4f7f)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div><b>Introduction to Project Management</b><span>Civil Service and Government Development Bureau · Oct 2025</span></div></div>
+          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#6cb4ff,#2f6bff)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><div><b>Graduate Development Program — Ireland</b><span>MCIT with Google · Nov 2024</span></div></div>
+          <div class="cert"><div class="g"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.4-.2-2H12v3.8h6c-.1 1-.8 2.5-2.3 3.5l3.6 2.8c2.1-2 3.3-4.9 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-.9.6-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5l-3.7 2.9C3.9 20.6 7.6 23 12 23z"/><path fill="#FBBC05" d="M5.8 14.1c-.2-.6-.4-1.3-.4-2.1s.1-1.4.3-2.1L2 7.1C1.4 8.6 1 10.3 1 12s.4 3.4 1.1 4.9l3.7-2.8z"/><path fill="#EA4335" d="M12 5.4c2 0 3.4.9 4.2 1.6l3.1-3C17.5 2.1 15 1 12 1 7.6 1 3.9 3.4 2.1 7.1l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div><div><b>Google Cloud Certified Cloud Digital Leader</b><span>Google · Oct 2024</span></div></div>
+          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#5ef0d2,#14a88f)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg></div><div><b>Soft Skills and AI Integration for the Digital Age</b><span>Qatar Skills Training Centre · Aug 2024</span></div></div>
+        </div>
+      </article>
+
+      <article class="card glass spot span-6 reveal" style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
+        <div style="max-width:640px">
+          <div class="when">Senior project · 2023 — 2024</div>
+          <h3 style="margin-top:6px">AI-Powered Journal App</h3>
+          <p style="color:var(--muted);font-size:.9rem;margin-top:6px">A full-stack journaling app where diary entries are saved to a calendar, so each day has its own page to write in and look back on.</p>
+          <ul style="margin-top:14px">
+            <li>Integrated the ChatGPT API to bring AI-driven features into the writing experience.</li>
+            <li>Used the Pinecone API, a vector database, to store and work with journal entries.</li>
+            <li>Built on MongoDB, Express, React and Node.js.</li>
+            <li>Backed by a 20,000-word dissertation on artificial intelligence and user experience.</li>
+          </ul>
+        </div>
+        <div class="tags"><span class="chip">ChatGPT API</span><span class="chip">Pinecone</span><span class="chip">MongoDB</span><span class="chip">Express</span><span class="chip">React</span><span class="chip">Node.js</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="reveal" style="margin-bottom:28px">
+      <div class="eyebrow">About</div>
+      <h2 class="title">A bit about me</h2>
+    </div>
+    <div class="about">
+      <div class="card glass spot reveal">
+        <p>I'm a Computer Science graduate from Liverpool John Moores University, working at the Ministry of Communications and Information Technology in Qatar. My job sits between technology and people: I turn technical requirements into plans that government entities can act on.</p>
+        <p>Outside work, I'm into personal finance and long-term investing, motion design, and building tools that keep my life organized. This site is where I share the useful ones.</p>
+        <div class="interests">
+          <div class="interest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>
+            <b>Investing</b><span>Long-term, data-driven</span></div>
+          <div class="interest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3V9z"/></svg>
+            <b>Motion design</b><span>Adobe After Effects</span></div>
+          <div class="interest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
+            <b>Reading</b><span>Financial non-fiction</span></div>
+        </div>
+      </div>
+      <div class="card glass spot reveal">
+        <div class="when" style="margin-bottom:14px">Toolkit</div>
+        <div class="skillset">
+          <span class="skill">Project Coordination</span><span class="skill">Stakeholder Management</span>
+          <span class="skill">Request for Proposal Management</span><span class="skill">Risk Assessment</span>
+          <span class="skill">Google Cloud</span><span class="skill">Generative AI</span>
+          <span class="skill">Data Analytics</span><span class="skill">Spreadsheets</span>
+          <span class="skill">Python</span><span class="skill">JavaScript</span><span class="skill">React</span>
+          <span class="skill">Node.js</span><span class="skill">SQL</span><span class="skill">HTML / CSS</span>
+          <span class="skill">After Effects</span>
+        </div>
+        <div class="when" style="margin:26px 0 14px">Languages</div>
+        <div class="skillset"><span class="skill">Bilingual — Arabic &amp; English</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="contact glass spot reveal">
+      <div class="eyebrow" style="justify-content:center">Contact</div>
+      <h2>Let's <span class="grad">talk.</span></h2>
+      <p>Questions about a template, an idea to share, or just want to connect? Reach out.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:ali.qahtani@proton.me">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></svg>
+          Email me</a>
+        <a class="btn btn-glass" href="https://www.linkedin.com/in/ali-qht/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          LinkedIn</a>
+      </div>
+    </div>
+  </section>
 </main>
 
+<footer>© <span id="year"></span> Ali Al Qahtani · Doha, Qatar</footer>
+
+<!-- Mobile dock -->
+<nav class="dock glass" id="dock" aria-label="Sections">
+  <span class="tab-pill" id="tabPill"></span>
+  <a href="#home" data-nav="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.2 12 3.5l8.5 6.7V20a1 1 0 0 1-1 1H15v-6h-6v6H4.5a1 1 0 0 1-1-1z"/></svg>Home</a>
+  <a href="#library" data-nav="library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Library</a>
+  <a href="#work" data-nav="work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="13.5" rx="2.5"/><path d="M16 7V5.5A2.5 2.5 0 0 0 13.5 3h-3A2.5 2.5 0 0 0 8 5.5V7"/></svg>Work</a>
+  <a href="#about" data-nav="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.6-3.8 3.8-6 7.5-6s6.9 2.2 7.5 6z"/></svg>About</a>
+  <a href="#contact" data-nav="contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Contact</a>
+</nav>
+
 <script>
-{
-const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)], still=matchMedia("(prefers-reduced-motion: reduce)").matches, clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), R=Math.random;
-$("year").textContent=new Date().getFullYear();
-$("h1").innerHTML=$("h1").textContent.split(" ").map((w,i)=>`<span style="animation-delay:${.1+i*.09}s">${w}</span>`).join(" ");
+/* =====================================================
+   LIBRARY — edit this list to add your files.
+   type:   "template" or "guide"
+   page:   a page about the item, e.g. "finance-master-sheet.html" (opens the page)
+   file:   path to the file in your repo, e.g. "files/net-worth.xlsx"
+           (leave as "" to show "Coming soon")
+   format: shown on the card, e.g. "Excel", "PDF", "Google Sheets"
+   color:  "blue" | "amber" | "violet" | "teal" | "pink"
+   icon:   "sheet" | "plane" | "book" | "chart" | "check"
+   ===================================================== */
+const LIBRARY = [
+  { type:"template", title:"Personal Finance Master Sheet", desc:"Budget, bank accounts, investments, assets, debts and net worth in one file, with a dashboard that turns it all into charts.", format:"Excel", page:"finance-master-sheet.html", color:"blue", icon:"chart" },
+  { type:"template", title:"Travel Planner", desc:"One sheet per city: places to visit, categories and estimated costs, so a whole trip fits on one screen.", format:"Excel", file:"", color:"amber", icon:"plane" },
+  { type:"guide", title:"Investing for Beginners in the Gulf", desc:"How I think about long-term investing, dollar-cost averaging and staying consistent.", format:"Guide", file:"", color:"violet", icon:"book" },
+  { type:"guide", title:"Project Management Basics", desc:"The essentials I've learned running projects: milestones, stakeholders and reporting.", format:"Guide", file:"", color:"pink", icon:"check" },
+];
 
-/* Stars and fireflies */
-$("stars").innerHTML=Array.from({length:60},()=>`<circle class="star" cx="${R()*100}%" cy="${R()*55}%" r="${.6+R()*1.3}" fill="#fff" style="animation-delay:-${R()*5}s"/>`).join("");
-for(const [s,n] of [[".hero",8],[".work",7],[".pin",7],[".lib",6],[".abt",6],[".end",6]]) for(let i=0;i<n;i++){ const f=document.createElement("i"); f.className="fly"; f.style.cssText=`left:${4+R()*92}%;top:${8+R()*78}%;--x:${R()*120-60}px;--y:${R()*120-60}px;animation-delay:-${R()*9}s,-${R()*3}s`; document.querySelector(s).append(f); }
+const ICONS = {
+  sheet:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/>',
+  plane:'<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
+  book:'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',
+  chart:'<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/>',
+  check:'<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>'
+};
+const COLORS = { blue:"i-home", amber:"i-lib", violet:"i-work", teal:"i-about", pink:"i-contact" };
 
-/* Journey: edit the stops here */
-const STOPS=[
- ["Off to university","September 2020. Computer Science at Liverpool John Moores University."],
- ["Built a journal app","My senior project: an AI-powered diary, made with React, Node.js and the ChatGPT API."],
- ["First Class Honours","Graduated in July 2024, with a dissertation on artificial intelligence and user experience."],
- ["Joined the Ministry","July 2024. Official title: Systems and Applications Programmer."],
- ["Today","IT Project Manager for Qatar's national government-to-government correspondence programme."]];
-const map=$("map"), walker=$("walker"), r1=$("r1"), r2=$("r2");
-STOPS.forEach(([t,d],i)=>{ const e=document.createElement("div"); e.className="stop "+(i%2?"l":"r"); e.innerHTML=`<span class="stone">${i+1}</span><div class="note"><h3 class="tag">${t}</h3><p>${d}</p></div>`; map.insertBefore(e,walker); });
-const stops=all(".stop"); let at=[], len=0, pts=[];
-const lay=()=>{ const w=map.clientWidth,h=map.clientHeight,m=innerWidth<801, top=m?84:100, gap=(h-top-(m?54:70))/(STOPS.length-1);
-  pts=STOPS.map((_,i)=>[m?(i%2?.27:.13)*w:w*(i%2?.36:.64),top+gap*i]);
-  let d=`M${pts[0]}`; at=[0]; r1.setAttribute("d",d);
-  for(let i=1;i<pts.length;i++){const [a,b]=pts[i-1],[x,y]=pts[i],k=m?w*.1:w*.14,s=i%2?1:-1; d+=`C${a+s*k*(m?.6:.5)},${b+gap*.62} ${x-s*k*(m?-.2:-.5)},${y-gap*.62} ${x},${y}`; r1.setAttribute("d",d); at.push(r1.getTotalLength());}
-  r2.setAttribute("d",d); len=at.at(-1); stops.forEach((s,i)=>{s.style.left=pts[i][0]+"px";s.style.top=pts[i][1]+"px"}); };
-let shown=0, goal=0, lastX=0, flip=1;
-const walk=()=>{ shown+=(goal-shown)*(still?1:.11); if(Math.abs(goal-shown)<.0005) shown=goal;
-  const n=STOPS.length-1, p=shown*n, i=Math.min(n-1,Math.floor(p)), f=p-i, e=clamp((f-.2)/.6), s=e*e*(3-2*e); // pause at each stone
-  const l=at[i]+(at[i+1]-at[i])*s, q=r1.getPointAtLength(l); const cur=s>.5?i+1:i;
-  if(Math.abs(q.x-lastX)>.4) flip=q.x<lastX?-1:1; const lean=clamp((q.x-lastX)*1.6,-14,14); lastX=q.x;
-  walker.style.transform=`translate(${q.x}px,${q.y-Math.sin(s*Math.PI)*26}px) rotate(${lean}deg)`;
-  stops.forEach((x,k)=>{ const done=k<cur; if(x.classList.contains("done")!==done) x.firstChild.innerHTML=done?'<svg viewBox="0 0 24 24" width="55%" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="margin-top:-4px"><path d="m4 12.5 5.5 5.5L20 6.5"/></svg>':k+1; x.classList.toggle("done",done); x.classList.toggle("now",k===cur); }); };
+const grid = document.getElementById("libGrid");
+grid.innerHTML = LIBRARY.map(it => {
+  const ready = !!(it.file || it.page);
+  const href = it.page || it.file;
+  return `<article class="item glass spot reveal" data-type="${it.type}">
+    <div class="top">
+      <div class="app-ico ${COLORS[it.color]||"i-home"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[it.icon]||ICONS.sheet}</svg></div>
+      <span class="chip ${ready?"":"soon"}">${ready ? (it.type==="guide"?"Guide":"Template") : "Coming soon"}</span>
+    </div>
+    <h3>${it.title}</h3>
+    <p>${it.desc}</p>
+    <div class="meta"><span>${it.format}</span>
+      <a class="dl" href="${ready?href:"#"}" ${ready ? (it.page ? "" : "download") : 'aria-disabled="true"'}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+        ${ready ? (it.page ? "View" : (it.type==="guide"?"Open":"Download")) : "Soon"}</a>
+    </div>
+  </article>`;
+}).join("");
 
-/* Certifications */
-const CERTS=[["Cloud Digital Leader","Google Cloud Certified Cloud Digital Leader","Google, October 2024"],["Copilot Studio","Microsoft Copilot Studio: Create Agents (PL-7008)","TeKnowledge, June 2026"],["Project Management","Foundations of Project Management","Google, January 2026"],["User Experience","Foundations of User Experience Design","Google, March 2026"],["Service Management","Information Technology Service Management and Monitoring Tools","Qatar Digital Academy, June 2026"],["Operations","Operations Core Processes","Qatar Digital Academy, June 2026"],["Ireland Program","Graduate Development Program, Ireland","MCIT with Google, November 2024"],["Self-Management","Self-Management and Work Organization","Civil Service and Government Development Bureau, November 2026"],["Intro to Projects","Introduction to Project Management","Civil Service and Government Development Bureau, October 2025"],["Soft Skills and AI","Soft Skills and AI Integration for the Digital Age","Qatar Skills Training Centre, August 2024"]];
-$("pills").innerHTML=CERTS.map(c=>`<button type="button">${c[0]}</button>`).join("");
-const pick=i=>{ all("#pills button").forEach((b,k)=>b.setAttribute("aria-pressed",k===i)); const c=$("cert"); c.innerHTML=`<b>${CERTS[i][1]}</b><span>${CERTS[i][2]}</span>`; c.classList.remove("hit"); void c.offsetWidth; c.classList.add("hit"); };
-all("#pills button").forEach((b,i)=>b.addEventListener("click",()=>pick(i))); pick(0);
+/* Segmented filter */
+const seg = document.getElementById("seg"), knob = document.getElementById("knob");
+const segBtns = [...seg.querySelectorAll("button")];
+function placeKnob(b){ knob.style.setProperty("--i", segBtns.indexOf(b)); }
+segBtns.forEach(b => b.addEventListener("click", () => {
+  segBtns.forEach(x => x.classList.remove("on")); b.classList.add("on"); placeKnob(b);
+  const f = b.dataset.filter;
+  grid.querySelectorAll(".item").forEach(card => card.classList.toggle("hide", f!=="all" && card.dataset.type!==f));
+}));
 
-/* Things pop in as they appear */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("go");io.unobserve(e.target)}}),{threshold:.2}); all(".pop").forEach(e=>io.observe(e));
+/* Reveal on scroll */
+const io = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting){ const t = e.target; t.classList.add("in"); io.unobserve(t); setTimeout(() => { t.style.transitionDelay = ""; }, 1300); }
+}), { threshold:.12, rootMargin:"0px 0px -40px 0px" });
+document.querySelectorAll(".reveal").forEach((el,i) => { el.style.transitionDelay = (i%3)*80+"ms"; io.observe(el); });
 
-/* Scroll and pointer */
-const links=all(".nav .l, .dock a"), secs=["work","journey","library","about"].map($), lands=all("[data-k]");
-const scroll=()=>{ const y=scrollY,h=innerHeight, t=$("journey").getBoundingClientRect(); goal=clamp(-t.top/(t.height-h));
-  $("nav").classList.toggle("solid",y>40); if(!still&&y<h*1.2) lands.forEach(l=>l.style.transform=`translateY(${y*l.dataset.k*2}px)`);
-  let c=""; secs.forEach(s=>{if(s.getBoundingClientRect().top<h*.45)c="#"+s.id}); if($("contact").getBoundingClientRect().top<h*.45)c=""; links.forEach(a=>a.classList.toggle("on",a.hash===c)); };
-addEventListener("scroll",scroll,{passive:true}); addEventListener("resize",()=>{lay();scroll()});
-if(!still) $("home").addEventListener("pointermove",e=>{ if(e.pointerType==="touch")return; $("hp").style.setProperty("--ry",(-9+(e.clientX/innerWidth-.5)*-16)+"deg"); $("hp").style.setProperty("--rx",(3+(e.clientY/innerHeight-.5)*-10)+"deg"); });
-const loop=()=>{ const b=$("pin").getBoundingClientRect(); if(b.top<innerHeight&&b.bottom>0) walk(); requestAnimationFrame(loop); };
-lay(); scroll(); document.fonts.ready.then(()=>{lay();scroll()}); walk(); loop();
+/* Years at MCIT, counted the way LinkedIn does (start month included) */
+(() => {
+  const el = document.getElementById("yearsAt"); const [y,m] = el.dataset.since.split("-").map(Number);
+  const now = new Date(); const months = (now.getFullYear()-y)*12 + (now.getMonth()+1-m) + 1;
+  const target = Math.floor(months/12*10)/10; let v = 0;
+  const tick = () => { v = Math.min(target, +(v+0.1).toFixed(1)); el.textContent = v.toFixed(1); if (v < target) setTimeout(tick, 900/(target*10)); };
+  el.textContent = "0.0"; setTimeout(tick, 700);
+})();
+
+/* Count-up stats */
+document.querySelectorAll("[data-count]").forEach(el => {
+  const target = +el.dataset.count; let n = 0;
+  const step = () => { n++; el.textContent = n; if (n < target) setTimeout(step, Math.max(60, 900/target)); };
+  setTimeout(step, 700);
+});
+
+/* Cursor spotlight on glass cards */
+document.addEventListener("pointermove", e => {
+  const card = e.target.closest(".spot"); if (!card) return;
+  const r = card.getBoundingClientRect();
+  card.style.setProperty("--mx", (e.clientX-r.left)+"px");
+  card.style.setProperty("--my", (e.clientY-r.top)+"px");
+});
+
+/* Scroll spy for top nav + dock */
+const pill = document.getElementById("pill");
+const topLinks = [...document.querySelectorAll(".topnav a:not(.brand)")];
+const dockLinks = [...document.querySelectorAll(".dock a")];
+function setActive(id){
+  topLinks.forEach(a => a.classList.toggle("active", a.dataset.nav===id));
+  dockLinks.forEach(a => a.classList.toggle("active", a.dataset.nav===id));
+  const di = dockLinks.findIndex(a => a.dataset.nav===id); if (di > -1) document.getElementById("tabPill").style.setProperty("--i", di);
+  const a = topLinks.find(x => x.dataset.nav===id);
+  if (a){ pill.style.left = a.offsetLeft+"px"; pill.style.width = a.offsetWidth+"px"; }
 }
+const sections = ["home","library","work","about","contact"].map(id => document.getElementById(id));
+function spy(){
+  const y = window.scrollY + window.innerHeight*.35;
+  let cur = "home";
+  sections.forEach(s => { if (s.offsetTop <= y) cur = s.id; });
+  if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) cur = "contact";
+  setActive(cur);
+}
+window.addEventListener("scroll", spy, { passive:true });
+window.addEventListener("resize", () => { spy(); placeKnob(seg.querySelector(".on")); });
+window.addEventListener("load", () => { spy(); placeKnob(seg.querySelector(".on")); });
+document.fonts && document.fonts.ready.then(() => { spy(); placeKnob(seg.querySelector(".on")); });
+
+
+/* ============ MICRO-ANIMATIONS ============ */
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const finePointer = matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+/* Headline: words rise in one by one */
+document.querySelectorAll(".hero h1 .split").forEach(el => {
+  el.innerHTML = el.textContent.split(" ").map((w,i) => `<span class="w" style="animation-delay:${120+i*110}ms">${w}</span>`).join(" ");
+});
+
+/* Section titles: letters cascade in when scrolled into view */
+document.querySelectorAll("h2.title").forEach(h => {
+  let i = 0;
+  h.innerHTML = h.textContent.split(" ").map(word =>
+    `<span class="wd">${[...word].map(c => `<span class="ch" style="transition-delay:${(i++)*22}ms">${c}</span>`).join("")}</span>`
+  ).join(" ");
+  h.setAttribute("aria-label", h.textContent);
+});
+
+/* Scroll progress line */
+const prog = document.getElementById("progress");
+const setProg = () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  prog.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+};
+addEventListener("scroll", setProg, { passive:true }); setProg();
+
+if (!reduce && finePointer) {
+  /* 3D tilt toward the cursor */
+  document.querySelectorAll(".card.glass, .item, .hero-main, .hero-card").forEach(el => {
+    el.classList.add("tilt");
+    const lift = el.classList.contains("item") ? " translateY(-6px)" : "";
+    el.addEventListener("pointermove", e => {
+      if (!el.classList.contains("in")) return;
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      const max = r.width > 600 ? 2.5 : 5;
+      el.classList.add("tilting");
+      el.style.transform = `perspective(1000px) rotateX(${(-y*max).toFixed(2)}deg) rotateY(${(x*max).toFixed(2)}deg)${lift}`;
+    });
+    el.addEventListener("pointerleave", () => { el.classList.remove("tilting"); el.style.transform = ""; });
+  });
+
+  /* Magnetic buttons */
+  document.querySelectorAll(".btn, .dl").forEach(b => {
+    b.classList.add("mag");
+    b.addEventListener("pointermove", e => {
+      const r = b.getBoundingClientRect();
+      const x = e.clientX - r.left - r.width/2, y = e.clientY - r.top - r.height/2;
+      b.style.transform = `translate(${x*.18}px, ${y*.28}px)`;
+    });
+    b.addEventListener("pointerleave", () => { b.style.transform = ""; });
+  });
+}
+
+
+
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
