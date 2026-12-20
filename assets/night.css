@@ -1,0 +1,31 @@
+/* Night city theme: same boxes as site.css, recoloured for the 3D background */
+@font-face{font-family:Dela;src:url(dela.woff2) format("woff2");font-display:swap}
+:root{--bg:#0e0530;--text:#fff4ff;--muted:rgba(240,224,255,.82);--faint:rgba(230,208,255,.66);
+  --glass:rgba(24,8,78,.76);--stroke:rgba(226,160,255,.3);--stroke-soft:rgba(226,170,255,.18);
+  --blue:#73e6ff;--violet:#a76bff;--teal:#73e6ff;--amber:#ffc46b;--pink:#ff5fc8}
+html{background:#0e0530}body{background:none}
+#city{position:fixed;inset:0;width:100%;height:100%;z-index:-2;background:linear-gradient(#150747,#4316a8 55%,#d646d8)}
+.glass{backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);box-shadow:inset 0 1px 0 rgba(255,210,255,.28),0 22px 60px -22px rgba(8,0,40,.8)}
+.btn-glass{backdrop-filter:none;-webkit-backdrop-filter:none}
+.grad{background-image:linear-gradient(100deg,#fff 5%,#ffb3e6 42%,#d3a8ff 70%,#8cecff)}
+.eyebrow{color:#ffd0f2}.eyebrow::before{background:var(--pink);height:2px}
+h2.title,#library .sub,#work .sub{text-shadow:0 2px 18px rgba(14,5,48,.95),0 0 4px rgba(14,5,48,.6)}
+#library .sub,#work .sub{color:#fff}
+.btn-primary{background:var(--pink);color:#16063f;box-shadow:0 10px 34px -8px rgba(255,95,200,.8)}
+.seg .knob{background:var(--pink)}
+.card:hover,.item:hover,.hero-main:hover{border-color:rgba(255,120,215,.75)}
+.hero-photo{min-height:270px}
+.hero-photo .scene{filter:saturate(.85) brightness(.62) hue-rotate(34deg)}
+.hero-photo::after{background:linear-gradient(180deg,rgba(60,16,150,.5),rgba(190,50,190,.28) 55%,rgba(18,6,62,.8))}
+.portrait{width:112px;height:112px}
+.portrait img{border-color:#fff;box-shadow:0 0 0 5px rgba(255,95,200,.55),0 0 40px rgba(255,95,200,.55)}
+.honours{background:linear-gradient(160deg,rgba(150,60,255,.5),rgba(24,8,78,.8))}
+.contact{background:rgba(24,8,78,.8)}
+footer{color:#16063f;font-weight:600}
+.hero{position:relative}
+.cat{position:absolute;z-index:3;width:74px;top:-57px;left:23%;pointer-events:none}
+.cat .tail{transform-box:fill-box;transform-origin:8% 4%;animation:tail 3.4s ease-in-out infinite alternate}@keyframes tail{from{transform:rotate(-9deg)}to{transform:rotate(15deg)}}
+.cat .ear{transform-box:fill-box;transform-origin:50% 100%;animation:ear 5.5s infinite}@keyframes ear{0%,90%,96%,100%{transform:none}93%{transform:rotate(-16deg)}}
+@media(max-width:900px){.cat{display:none}}
+@media(max-width:760px){.glass{--glass:rgba(24,8,78,.93);backdrop-filter:none;-webkit-backdrop-filter:none}.dock{background:rgba(20,8,66,.9)}.hero-photo{min-height:210px}}
+.hero h1{font-size:clamp(2.6rem,5.2vw,4.5rem)}
