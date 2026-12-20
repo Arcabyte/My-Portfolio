@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#07080d">
+<meta name="theme-color" content="#150747">
 <title>Personal Finance Master Sheet — Free Excel Template · Ali Al Qahtani</title>
 <meta name="description" content="A free Excel template that tracks your budget, bank accounts, investments, assets, debts and net worth, with a dashboard that turns it all into charts.">
 <link rel="canonical" href="https://ali-qht.com/finance-master-sheet.html">
@@ -94,15 +94,12 @@
   }
   @media (max-width:440px){.steps{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="assets/night.css">
 </head>
 <body>
 
 <div class="progress" id="progress" aria-hidden="true"></div>
-<div class="bg" aria-hidden="true">
-  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
-</div>
-<div class="grid-lines" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
+<canvas id="city" aria-hidden="true"></canvas>
 
 <nav class="bar glass" aria-label="Page">
   <a href="index.html#library">
@@ -159,7 +156,7 @@
         </figure>
       </div>
     </div>
-    <p style="color:var(--faint);font-size:.82rem;margin-top:12px">All numbers in the screenshots and the file are made up for illustration.</p>
+    <p class="note">All numbers in the screenshots and the file are made up for illustration.</p>
   </section>
 
   <!-- ============ WHAT'S INSIDE ============ -->
@@ -196,7 +193,7 @@
       <div class="step"><b>Snapshot</b><span>In Net worth, add the new month and paste the Present row as values.</span></div>
       <div class="step"><b>Review</b><span>Open the Dashboard and check the trend.</span></div>
     </div>
-    <p style="color:var(--faint);font-size:.84rem;margin-top:14px">Live stock and crypto prices use Excel's Stocks data type, which needs Microsoft 365. The Solana price feed only works in Excel for Windows.</p>
+    <p class="note">Live stock and crypto prices use Excel's Stocks data type, which needs Microsoft 365. The Solana price feed only works in Excel for Windows.</p>
   </section>
 
   <!-- ============ HOW I INVEST ============ -->
@@ -314,5 +311,6 @@ addEventListener("keydown", e => { if (e.key === "Escape") lb.classList.remove("
 
 document.getElementById("year").textContent = new Date().getFullYear();
 </script>
+<script type="module" src="assets/city.js"></script>
 </body>
 </html>

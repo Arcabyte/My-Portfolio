@@ -29,3 +29,16 @@ footer{color:#16063f;font-weight:600}
 @media(max-width:900px){.cat{display:none}}
 @media(max-width:760px){.glass{--glass:rgba(24,8,78,.93);backdrop-filter:none;-webkit-backdrop-filter:none}.dock{background:rgba(20,8,66,.9)}.hero-photo{min-height:210px}}
 .hero h1{font-size:clamp(2.6rem,5.2vw,4.5rem)}
+
+/* Template pages */
+main .sub{color:#fff;text-shadow:0 2px 18px rgba(14,5,48,.95),0 0 4px rgba(14,5,48,.6)}
+.t-hero>.reveal,.tabc,.step,.disclaimer{background:rgba(24,8,78,.93);border:1px solid var(--stroke)}
+.t-hero>.reveal{padding:44px;border-radius:var(--radius);box-shadow:inset 0 1px 0 rgba(255,210,255,.28),0 22px 60px -22px rgba(8,0,40,.8)}
+.tabc,.step{transition:border-color .3s}.tabc:hover,.step:hover{border-color:rgba(255,120,215,.75)}
+.step::before,.bar a.dlbar{background:var(--pink);color:#16063f}.bar a.dlbar:hover{background:#ff8ad6;color:#16063f}
+.disclaimer{color:var(--muted)}
+.note{width:fit-content;margin-top:14px;padding:9px 15px;border-radius:14px;font-size:.84rem;color:var(--muted);background:rgba(24,8,78,.93)}
+.dl-card{background:rgba(24,8,78,.8)}
+.lightbox{background:rgba(14,5,48,.88)}
+@media(max-width:760px){.t-hero>.reveal{padding:28px 22px}}
+@media(max-width:760px){h2.title+.sub{padding:10px 14px;border-radius:14px;background:rgba(24,8,78,.82);text-shadow:none}}
