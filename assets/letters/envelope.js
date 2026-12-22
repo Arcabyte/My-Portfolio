@@ -10,14 +10,14 @@ const scene = new T.Scene(), cam = new T.PerspectiveCamera(28, 1, 10, 9000);
 
 /* Studio lights, seen only as reflections in the glass */
 {
-  const s = new T.Scene(); s.background = new T.Color("#5a2434");
+  const s = new T.Scene(); s.background = new T.Color("#2b2070");
   const box = (c, k, w, h, x, y, z) => { const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ color: new T.Color(c).multiplyScalar(k), side: T.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); s.add(m); };
-  box("#ffffff", 7, 5, 2, 0, 7, 3); box("#ffd9e4", 5, 1.2, 7, -7, 1, 3); box("#9ff3ea", 5, 1.6, 6, 7, 0, 1); box("#ffffff", 3, 6, .5, 1, -6, 4); box("#ffffff", 3, 1, 1, 2, 3, 8);
+  box("#ffffff", 7, 5, 2, 0, 7, 3); box("#ff8ac4", 9, 1.2, 7, -7, 1, 3); box("#6fd6f2", 9, 1.6, 6, 7, 0, 1); box("#ffffff", 3, 6, .5, 1, -6, 4); box("#ffffff", 3, 1, 1, 2, 3, 8);
   const p = new T.PMREMGenerator(gl); scene.environment = p.fromScene(s, .025).texture;
 }
 const sun = new T.DirectionalLight("#fff", 1.6); sun.position.set(-1, 2, 3); scene.add(sun);
 
-/* Backdrop: maroon, postmark waves and the name */
+/* Backdrop: the night city, the moon and the name */
 const paint = document.createElement("canvas"), pen = paint.getContext("2d");
 const tex = new T.CanvasTexture(paint); tex.colorSpace = T.SRGBColorSpace; tex.generateMipmaps = false; tex.minFilter = 1006;
 const wall = new T.Mesh(new T.PlaneGeometry(1, 1), new T.MeshBasicMaterial({ map: tex })); scene.add(wall);
@@ -26,34 +26,47 @@ const wall = new T.Mesh(new T.PlaneGeometry(1, 1), new T.MeshBasicMaterial({ map
 const W = 100, H = 66, env = new T.Group(); scene.add(env);
 const poly = (pts, r) => { const s = new T.Shape(), n = pts.length; pts.forEach((p, i) => { const a = pts[(i + n - 1) % n], b = pts[(i + 1) % n], u = (q) => { const l = Math.hypot(q[0] - p[0], q[1] - p[1]); return [p[0] + (q[0] - p[0]) / l * r, p[1] + (q[1] - p[1]) / l * r]; }, A = u(a), B = u(b); i ? s.lineTo(...A) : s.moveTo(...A); s.quadraticCurveTo(p[0], p[1], ...B); }); s.closePath(); return s; };
 const slab = (sh, d, b) => new T.ExtrudeGeometry(sh, { depth: d, bevelEnabled: true, bevelThickness: b, bevelSize: b, bevelOffset: -b, bevelSegments: 6, curveSegments: 14 });
-const glass = (o) => new T.MeshPhysicalMaterial({ transmission: 1, roughness: .07, ior: 1.42, thickness: 9, color: "#ffffff", attenuationColor: new T.Color("#ffc4d4"), attenuationDistance: 60, envMapIntensity: 1.7, emissive: new T.Color("#ff8fb0"), emissiveIntensity: .05, specularIntensity: 1, clearcoat: 1, clearcoatRoughness: .04, ...o });
+const glass = (o) => new T.MeshPhysicalMaterial({ transmission: 1, roughness: .07, ior: 1.42, thickness: 9, color: "#ffffff", attenuationColor: new T.Color("#cfc2ff"), attenuationDistance: 60, envMapIntensity: 1.7, emissive: new T.Color("#7d63ff"), emissiveIntensity: .07, specularIntensity: 1, clearcoat: 1, clearcoatRoughness: .04, ...o });
 const body = new T.Mesh(slab(poly([[-W / 2, -H / 2], [W / 2, -H / 2], [W / 2, H / 2], [-W / 2, H / 2]], 8), 3, 2.4), glass({ dispersion: 3 })); body.position.z = -3; env.add(body);
 const pocket = new T.Mesh(slab(poly([[-W / 2 + .6, -H / 2 + .6], [W / 2 - .6, -H / 2 + .6], [W / 2 - .6, H / 2 - 14], [0, -8], [-W / 2 + .6, H / 2 - 14]], 5), .8, 1.1), glass({ roughness: .24, thickness: 5, emissiveIntensity: .13 })); pocket.position.z = 4.4; env.add(pocket);
 const flap = new T.Group(); flap.position.set(0, H / 2 - .8, 5.6); env.add(flap);
 const lid = new T.Mesh(slab(poly([[-W / 2 + 1, 0], [W / 2 - 1, 0], [0, -40]], 6), .9, 1.1), glass({ roughness: .13, thickness: 6, emissiveIntensity: .22 })); flap.add(lid);
-/* Seal with the nine-point edge */
+/* Seal */
 const seal = new T.Group(); { const pts = Array.from({ length: 36 }, (_, i) => { const a = i / 36 * Math.PI * 2, r = i % 2 ? 6.9 : 7.9; return [Math.cos(a) * r, Math.sin(a) * r]; });
   const m = new T.Mesh(slab(poly(pts, .4), 1, .5), new T.MeshPhysicalMaterial({ color: "#ffffff", roughness: .32, clearcoat: 1 })); seal.add(m);
-  const c = document.createElement("canvas"); c.width = c.height = 256; const x = c.getContext("2d"); x.fillStyle = "#8a1538"; x.font = "800 118px Wide"; x.textAlign = "center"; x.fillText("AQ", 128, 170);
+  const c = document.createElement("canvas"); c.width = c.height = 256; const x = c.getContext("2d"); x.fillStyle = "#46309a"; x.font = "800 118px Wide"; x.textAlign = "center"; x.fillText("AQ", 128, 170);
   const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; const f = new T.Mesh(new T.PlaneGeometry(9.6, 9.6), new T.MeshBasicMaterial({ map: t, transparent: true })); f.position.z = 1.62; seal.add(f);
   seal.position.set(0, -31, 2.4); flap.add(seal); }
 /* Letter */
-const letter = new T.Group(); { const c = document.createElement("canvas"); c.width = 1024; c.height = 700; const x = c.getContext("2d"); x.fillStyle = "#fffafb"; x.fillRect(0, 0, 1024, 700);
-  x.fillStyle = "#8a1538"; x.font = "800 104px Wide"; x.fillText("Hello.", 78, 170); x.fillStyle = "#26060f"; x.font = "500 58px Text"; ["You opened the envelope.", "Most people just scroll."].forEach((l, i) => x.fillText(l, 80, 280 + i * 80)); x.fillText("Ali", 80, 470);
+const letter = new T.Group(); { const c = document.createElement("canvas"); c.width = 1024; c.height = 700; const x = c.getContext("2d"); x.fillStyle = "#f3eefc"; x.fillRect(0, 0, 1024, 700);
+  x.fillStyle = "#46309a"; x.font = "800 104px Wide"; x.fillText("Hello.", 78, 170); x.fillStyle = "#120d33"; x.font = "500 58px Text"; ["You opened the envelope.", "Most people just scroll."].forEach((l, i) => x.fillText(l, 80, 280 + i * 80)); x.fillText("Ali", 80, 470);
   const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8;
   const g = new T.ShapeGeometry(poly([[-43, 0], [43, 0], [43, 58.8], [-43, 58.8]], 3)), uv = g.attributes.uv, p = g.attributes.position; for (let i = 0; i < uv.count; i++) uv.setXY(i, (p.getX(i) + 43) / 86, p.getY(i) / 58.8);
   letter.add(new T.Mesh(g, new T.MeshBasicMaterial({ map: t, side: T.DoubleSide }))); letter.position.set(0, -H / 2 + 5, 3.2); letter.visible = false; env.add(letter); }
 
 let w, h, size, home, phone;
+function city() {
+  let s = 7; const r = () => (s = s * 16807 % 2147483647) / 2147483647; r();
+  pen.fillStyle = "#120d33"; pen.fillRect(0, 0, w, h);
+  pen.fillStyle = "#b9add9"; for (let i = 0; i < 70; i++) { pen.globalAlpha = .25 + r() * .6; pen.fillRect(r() * w, r() * h * .5, 2, 2); } pen.globalAlpha = 1;
+  const mx = w * (phone ? .82 : .9), my = h * (phone ? .27 : .24), mr = phone ? 34 : Math.min(w, h) * .085;
+  pen.fillStyle = "#1c1550"; pen.beginPath(); pen.arc(mx, my, mr * 2.1, 0, 7); pen.fill();
+  pen.fillStyle = "#f3eefc"; pen.beginPath(); pen.arc(mx, my, mr, 0, 7); pen.fill();
+  const floor = h * (phone ? .66 : .74), u = phone ? .62 : 1;
+  const row = (color, lo, hi, lit) => { for (let x = -20; x < w;) { const bw = (54 + r() * 74) * u, bh = h * (lo + r() * (hi - lo)), y = floor - bh; pen.fillStyle = color; pen.fillRect(x, y, bw + 1, h - y);
+    if (r() < .3) pen.fillRect(x + bw * .45, y - 26 * u, 3, 28 * u);
+    if (lit) for (let a = x + 11 * u; a < x + bw - 14 * u; a += 17 * u) for (let b = y + 14 * u; b < floor - 6; b += 24 * u) { const k = r(); if (k < .2) { pen.fillStyle = k < .035 ? "#ff8ac4" : k < .12 ? "#6fd6f2" : "#7f6ad8"; pen.globalAlpha = k < .12 ? .8 : .6; pen.fillRect(a, b, 7 * u, 11 * u); pen.globalAlpha = 1; } }
+    x += bw + (r() < .25 ? 12 * u : 0); } };
+  row("#1a1348", .22, .42, false); row("#231a5c", .06, .27, true);
+  const g = pen.createLinearGradient(0, floor - h * .05, 0, floor + h * .04); g.addColorStop(0, "rgba(18,13,51,0)"); g.addColorStop(1, "#120d33"); pen.fillStyle = g; pen.fillRect(0, floor - h * .05, w, h);
+}
 function layout() {
   const r = hero.getBoundingClientRect(); w = r.width; h = r.height; phone = w < 700;
   const d = Math.min(devicePixelRatio, phone ? 2 : 1.75); gl.setPixelRatio(d); gl.setSize(w, h, false);
   cam.aspect = w / h; cam.position.z = h / 2 / Math.tan(cam.fov * Math.PI / 360); cam.far = cam.position.z * 2; cam.updateProjectionMatrix();
   wall.scale.set(w, h, 1);
   paint.width = Math.round(w * d); paint.height = Math.round(h * d); pen.setTransform(d, 0, 0, d, 0, 0);
-  pen.fillStyle = "#8a1538"; pen.fillRect(0, 0, w, h);
-  pen.strokeStyle = "#a62c52"; pen.lineWidth = phone ? 5 : 9; const g = phone ? 21 : 38, l = phone ? 90 : 190;
-  for (let k = 0; k < 7; k++) { pen.beginPath(); const y0 = h * (phone ? .33 : .3) + k * g; for (let x = w * (phone ? .1 : .44); x <= w + 10; x += 4) pen.lineTo(x, y0 + Math.sin(x / l * Math.PI * 2) * g * .42); pen.stroke(); }
+  city();
   const cs = getComputedStyle(name), fs = parseFloat(cs.fontSize); pen.fillStyle = "#fff"; pen.font = `800 ${fs}px Wide`; pen.textBaseline = "alphabetic";
   for (const s of name.children) { const b = s.getBoundingClientRect(), m = pen.measureText(s.textContent), a = m.fontBoundingBoxAscent, e = m.fontBoundingBoxDescent; pen.fillText(s.textContent, b.left - r.left, b.top - r.top + (b.height - a - e) / 2 + a); }
   tex.dispose(); tex.needsUpdate = true;

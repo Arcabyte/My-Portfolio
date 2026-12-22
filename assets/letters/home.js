@@ -37,23 +37,23 @@ $("year").textContent = new Date().getFullYear();
   const svg = $("scene"), hub = $("hub"), say = $("hubsay"), NS = "http://www.w3.org/2000/svg";
   const wins = (x, y, cols, rows, w, h, gx, gy) => { let s = ""; for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) s += `<rect class="win" x="${x + c * gx}" y="${y + r * gy}" width="${w}" height="${h}" rx="2"/>`; return s; };
   /* x = centre, y = roof (where letters leave and land) */
+  const block = (x, y, w, a, b) => `<path fill="${a}" d="M${x} 470V${y}h${w}v${470 - y}z"/><path fill="${b}" d="M${x + w * .62} ${y}h${w * .38}v${470 - y}h${-w * .38}z"/>`;
   const T = [
-    { n: "the university", x: 110, y: 318, s: `<path fill="#f3d9b4" d="M20 455V340h180v115z"/><path fill="#8a1538" d="M10 342 110 296l100 46z"/>` + wins(42, 362, 5, 1, 18, 62, 30, 0) },
-    { n: "the council", x: 275, y: 210, s: `<path fill="#fff" d="M225 455V214h100v241z"/><path fill="#d8ecf7" d="M275 214h50v241h-50z"/>` + wins(240, 234, 4, 8, 12, 14, 20, 26).replaceAll('class="win"', 'class="win dk"') },
-    { n: "the ministry", x: 445, y: 262, s: `<path fill="#8a1538" d="M365 455V262h160v193z"/><path fill="#701029" d="M445 262h80v193h-80z"/>` + wins(384, 284, 5, 5, 14, 20, 28, 32) },
-    { n: "the authority", x: 625, y: 180, s: `<path fill="#075f66" d="M575 455V230c0-70 50-50 50-50s50-20 50 50v225z"/><path fill="#064c52" d="M625 180s50-20 50 50v225h-50z"/>` + wins(592, 236, 4, 8, 11, 13, 18, 25) },
-    { n: "the hospital", x: 805, y: 288, s: `<path fill="#fff" d="M715 455V300h180v155z"/><path fill="#d8ecf7" d="M805 300h90v155h-90z"/><path fill="#d1284f" d="M794 312h22v13h13v22h-13v13h-22v-13h-13v-22h13z" transform="translate(0 -4)"/>` + wins(734, 372, 6, 2, 14, 20, 26, 36).replaceAll('class="win"', 'class="win dk"') },
-    { n: "the municipality", x: 1040, y: 246, s: `<path fill="#e8a64c" d="M950 455V330h180v125z"/><path fill="#cf8d35" d="M1010 455V250h60v205z"/><path fill="#8a1538" d="m1002 252 38-34 38 34z"/>` + wins(966, 350, 2, 2, 14, 24, 24, 42) + wins(1084, 350, 2, 2, 14, 24, 22, 42) + `<circle cx="1040" cy="290" r="16" fill="#fff"/><path d="M1040 281v9l6 5" stroke="#26060f" stroke-width="3" fill="none"/>` },
+    { n: "the university", x: 110, y: 318, s: `<path fill="#5a42b8" d="M20 470V340h180v130z"/><path fill="#ff8ac4" d="M10 342 110 296l100 46z"/>` + wins(42, 366, 5, 1, 18, 66, 30, 0) },
+    { n: "the council", x: 275, y: 200, s: block(225, 200, 100, "#4a37a3", "#3f2e90") + wins(240, 224, 4, 9, 12, 14, 20, 26) },
+    { n: "the ministry", x: 445, y: 262, s: block(365, 262, 160, "#6a4fd0", "#5a42b8") + wins(384, 286, 5, 5, 14, 20, 28, 34) },
+    { n: "the authority", x: 625, y: 170, s: `<path fill="#ff8ac4" d="M622 120h6v54h-6z"/><circle cx="625" cy="118" r="6" fill="#ff8ac4"/>` + block(575, 172, 100, "#3f2e90", "#352679") + wins(591, 196, 4, 10, 12, 13, 19, 25) },
+    { n: "the hospital", x: 805, y: 288, s: block(715, 300, 180, "#8a72e6", "#775ed8") + `<path fill="#fff" d="M794 308h22v13h13v22h-13v13h-22v-13h-13v-22h13z"/>` + wins(734, 378, 6, 2, 14, 20, 26, 38) },
+    { n: "the city hall", x: 1040, y: 246, s: `<path fill="#4a37a3" d="M950 470V330h180v140z"/><path fill="#5a42b8" d="M1010 470V250h60v220z"/><path fill="#ff8ac4" d="m1002 252 38-34 38 34z"/>` + wins(966, 352, 2, 2, 14, 24, 24, 46) + wins(1084, 352, 2, 2, 14, 24, 22, 46) + `<circle cx="1040" cy="290" r="16" fill="#f3eefc"/><path d="M1040 281v9l6 5" stroke="#120d33" stroke-width="3" fill="none"/>` },
   ];
-  const wave = (y, c, o) => `<path fill="${c}" d="M-200 ${y}${Array.from({ length: 20 }, (_, i) => `q50 ${i % 2 ? 14 : -14} 100 0`).join("")}V600H-200z"><animateTransform attributeName="transform" type="translate" values="0 0;${o} 0;0 0" dur="${8 + Math.abs(o) / 20}s" repeatCount="${calm ? 0 : "indefinite"}" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" keyTimes="0;.5;1"/></path>`;
-  svg.innerHTML = `<style>.win.dk{fill:rgba(7,95,102,.38)!important}.lit .win.dk{fill:#f2b53a!important}</style>
-    <circle cx="930" cy="120" r="54" fill="#fff3c4"/>
-    <g fill="#fff" opacity=".85"><path d="M90 150h150a26 26 0 0 0-22-40 44 44 0 0 0-82-8 28 28 0 0 0-46 48z"/><path d="M700 96h110a19 19 0 0 0-16-30 32 32 0 0 0-60-6 20 20 0 0 0-34 36z" opacity=".7"/></g>
-    <path fill="#e9c892" d="M-200 448h1600v40H-200z"/>
+  const far = [[-40, 90], [60, 70], [150, 110], [330, 80], [520, 90], [690, 70], [880, 100], [1130, 110]].map(([x, w], i) => `<path fill="#261b68" d="M${x} 470V${250 + (i * 53) % 110}h${w}v300z"/>`).join("");
+  const stars = Array.from({ length: 46 }, (_, i) => `<circle cx="${(i * 263) % 1200}" cy="${(i * 97) % 230}" r="${1 + i % 3 * .6}" fill="#f3eefc" opacity="${.3 + i % 5 * .13}"/>`).join("");
+  const car = x => `<rect x="${x}" y="492" width="150" height="34" rx="9" fill="#f3eefc"/><rect x="${x}" y="514" width="150" height="5" fill="#ff8ac4"/>` + [0, 1, 2, 3, 4].map(k => `<rect x="${x + 13 + k * 26}" y="498" width="19" height="12" rx="3" fill="#46309a"/>`).join("");
+  svg.innerHTML = `${stars}<circle cx="815" cy="165" r="40" fill="#f3eefc"/>${far}
     ${T.map((t, i) => `<g class="b" data-i="${i}" tabindex="0" role="button" aria-label="Send a letter from ${t.n}"><g class="box">${t.s}</g></g>`).join("")}
-    ${wave(476, "#1aa6a6", 40)}
-    <g><path fill="#7a3f1d" d="M470 486c30 8 150 8 190-14-8 34-30 50-50 50H510c-20 0-34-18-40-36z"/><path fill="#fff" d="M566 384c46 20 66 54 66 86h-66z"/><path stroke="#4c2410" stroke-width="6" d="M564 376v106"/>${calm ? "" : `<animateTransform attributeName="transform" type="translate" values="-90 0;70 3;-90 0" dur="26s" repeatCount="indefinite"/>`}</g>
-    ${wave(508, "#0f8b8d", -50)}<g id="air" style="pointer-events:none"></g>`;
+    <path fill="#0b0823" d="M-200 468h1600v120H-200z"/><path fill="#372b7a" d="M-200 527h1600v6H-200z"/>
+    <g>${car(-480)}${car(-325)}${car(-170)}${calm ? "" : `<animateTransform attributeName="transform" type="translate" values="0 0;1900 0;1900 0" keyTimes="0;.6;1" dur="13s" repeatCount="indefinite"/>`}</g>
+    <g id="air" style="pointer-events:none"></g>`;
   const air = $("air"), el = [...svg.querySelectorAll(".b")];
   let set = [], sent = 0, busy = 0, touched = false, seen = false;
   const fit = () => { const small = innerWidth < 700; svg.setAttribute("viewBox", small ? "350 0 560 560" : "0 0 1200 560"); set = small ? [2, 3, 4] : [0, 1, 2, 3, 4, 5]; el.forEach((e, i) => e.setAttribute("tabindex", set.includes(i) ? 0 : -1)); };
@@ -61,7 +61,7 @@ $("year").textContent = new Date().getFullYear();
   const post = (a, mine) => {
     const o = set.filter(i => i !== a), b = o[Math.random() * o.length | 0], A = T[a], B = T[b], mid = innerWidth < 700 ? 630 : 600, top = 70;
     const g = document.createElementNS(NS, "g");
-    g.innerHTML = `<rect x="-24" y="-16" width="48" height="32" rx="5" fill="#fff"/><path d="M-21-12 0 4l21-16" fill="none" stroke="#c9aab4" stroke-width="3" stroke-linejoin="round"/><circle r="8" cy="3" fill="#8a1538" class="s" opacity="0"/>`;
+    g.innerHTML = `<rect x="-24" y="-16" width="48" height="32" rx="5" fill="#fff"/><path d="M-21-12 0 4l21-16" fill="none" stroke="#8a72e6" stroke-width="3" stroke-linejoin="round"/><circle r="8" cy="3" fill="#ff3d9a" class="s" opacity="0"/>`;
     air.append(g); el[a].classList.add("go"); setTimeout(() => el[a].classList.remove("go"), 220); busy++;
     const t0 = performance.now(), D = calm ? 1 : 2300; let done = false;
     const q = (p, c, r, t) => (1 - t) ** 2 * p + 2 * (1 - t) * t * c + t * t * r;
@@ -121,7 +121,7 @@ $("year").textContent = new Date().getFullYear();
     if (calm) return;
     const r = c.getBoundingClientRect(), f = document.createElement("div"); f.className = "flyer";
     f.style.cssText = `left:${r.left + r.width / 2 - 27}px;top:${r.top}px`;
-    f.innerHTML = `<svg viewBox="-27 -19 54 38"><rect x="-25" y="-17" width="50" height="34" rx="6" fill="#fff"/><path d="M-22-13 0 4l22-17" fill="none" stroke="#8a1538" stroke-width="3" stroke-linejoin="round"/></svg>`;
+    f.innerHTML = `<svg viewBox="-27 -19 54 38"><rect x="-25" y="-17" width="50" height="34" rx="6" fill="#fff"/><path d="M-22-13 0 4l22-17" fill="none" stroke="#46309a" stroke-width="3" stroke-linejoin="round"/></svg>`;
     document.body.append(f);
     f.animate([{ transform: "translate(0,0) scale(.3)" }, { transform: "translate(30px,-90px) rotate(-14deg) scale(1.5)", offset: .35 }, { transform: `translate(${innerWidth * .4}px,${-innerHeight}px) rotate(24deg) scale(1)` }], { duration: 1500, easing: "cubic-bezier(.4,0,.5,1)" }).onfinish = () => f.remove();
   });
