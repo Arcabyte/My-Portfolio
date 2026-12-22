@@ -6,7 +6,7 @@
 #envelope:active{cursor:grabbing}
 .hero-in{position:relative;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(92px,13svh,140px) 0 88px;pointer-events:none}
 .hero-in a{pointer-events:auto;position:relative;z-index:3}
-h1{font-size:min(15.2vw,33svh,215px);line-height:.9;margin-left:-.05em}
+h1{font-size:clamp(110px,min(15.2vw,(100svh - 375px)/1.8),215px);line-height:.9;margin-left:-.05em}
 h1 span{display:block;width:max-content}
 .ready h1{color:transparent}
 .ready h1::selection{color:transparent}
