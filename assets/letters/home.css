@@ -35,6 +35,7 @@ h1 span{display:block;width:max-content}
 .job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 64px;margin-top:80px}
 .where p{color:var(--soft);margin-top:6px}.where h3{font-size:1.5rem}.where small{font-size:.88rem}
 dl{display:grid;grid-template-columns:1fr 1fr;gap:34px 48px}
+.full{grid-column:1/-1}
 dt{font-weight:700;font-size:1.2rem;color:var(--pink);margin-bottom:4px}dd{margin:0}
 .school{padding-top:40px;border-top:2px solid var(--line);margin-top:48px}
 .degree{font-size:1.2rem;line-height:1.5;max-width:38em}
