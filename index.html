@@ -2,406 +2,143 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#150747">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Ali Al Qahtani</title>
-<meta name="description" content="Ali Al Qahtani — project manager for national government platforms in Qatar. Templates, guides and work.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#8a1538">
+<title>Ali Al Qahtani, IT Project Manager in Doha</title>
+<meta name="description" content="Ali Al Qahtani is a project manager at Qatar's Ministry of Communications and Information Technology, responsible for the platforms government entities use to send official letters.">
 <link rel="canonical" href="https://ali-qht.com/">
-<meta property="og:type" content="website">
+<meta property="og:type" content="profile">
 <meta property="og:url" content="https://ali-qht.com/">
 <meta property="og:title" content="Ali Al Qahtani">
-<meta property="og:description" content="Project manager for national government platforms in Qatar. Templates, guides and work.">
-<meta property="og:image" content="https://ali-qht.com/assets/share.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:description" content="I manage the platforms Qatar's government uses to send official letters.">
+<meta property="og:image" content="https://ali-qht.com/assets/letters/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ali Al Qahtani">
-<meta name="twitter:description" content="Project manager for national government platforms in Qatar. Templates, guides and work.">
-<meta name="twitter:image" content="https://ali-qht.com/assets/share.jpg">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%2307080d'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='-apple-system,Helvetica,Arial' font-weight='700' font-size='30' fill='white'>AQ</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/night.css?v=2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='15' fill='%238a1538'/><rect x='11' y='18' width='42' height='29' rx='5' fill='white'/><path d='M13 21l19 15 19-15' fill='none' stroke='%238a1538' stroke-width='4' stroke-linejoin='round'/></svg>">
+<link rel="preload" href="assets/letters/wide.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/letters/base.css">
+<link rel="stylesheet" href="assets/letters/home.css">
 </head>
-<body>
+<body class="has-tabs">
 
-<div class="progress" id="progress" aria-hidden="true"></div>
-
-<!-- Animated 3D night city -->
-<canvas id="city" aria-hidden="true"></canvas>
-
-<!-- Desktop navigation -->
-<nav class="topnav glass" id="topnav" aria-label="Main">
-  <a href="#home" class="brand" data-nav="home"><img src="assets/avatar.webp" alt=""><span>Ali</span></a>
-  <span class="pill" id="pill"></span>
-  <a href="#home" data-nav="home">Home</a>
-  <a href="#library" data-nav="library">Library</a>
-  <a href="#work" data-nav="work">Work</a>
-  <a href="#about" data-nav="about">About</a>
-  <a href="#contact" data-nav="contact">Contact</a>
+<nav class="nav tabs glass" id="nav" aria-label="Main">
+  <span class="lens" aria-hidden="true"></span>
+  <a href="#home"><svg viewBox="0 0 24 24"><path d="M3.500 11 12 4l8.500 7v8.500a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1z"/></svg>Home</a>
+  <a href="#work"><svg viewBox="0 0 24 24"><rect x="3" y="7.500" width="18" height="12.500" rx="2.500"/><path d="M8.500 7.500V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.500"/></svg>Work</a>
+  <a href="#projects"><svg viewBox="0 0 24 24"><rect x="3.500" y="4.500" width="17" height="16" rx="3"/><path d="M3.500 10h17M8 2.500v4M16 2.500v4"/></svg>Projects</a>
+  <a href="#about"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c.8-3.600 3.800-5.500 7.500-5.500s6.700 1.900 7.500 5.500"/></svg>About</a>
+  <a href="#contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="m4 7.500 8 6 8-6"/></svg>Contact</a>
 </nav>
 
 <main>
 
-  <!-- ============ HERO ============ -->
-  <section id="home" class="hero">
-    <svg class="cat" viewBox="0 0 104 172" aria-hidden="true"><g class="tail"><path d="M58 98c34 8 48 34 40 62-4 16-22 18-26 8" fill="none" stroke="#0b0328" stroke-width="11" stroke-linecap="round"/></g>
-      <path d="M6 110c-4-34 8-52 22-60 16 0 40 22 40 60z" fill="#0b0328"/><circle cx="26" cy="34" r="20" fill="#0b0328"/><path class="ear" d="M9 24 8 0l17 14z" fill="#0b0328"/><path d="m28 14 16-13 1 25z" fill="#0b0328"/>
-      <path d="M45 26c3 12-1 22-8 27 18 6 33 28 34 56" fill="none" stroke="#ff8fdc" stroke-width="2.500" stroke-linecap="round"/><path d="M13 34h6M30 34h6" stroke="#73e6ff" stroke-width="4" stroke-linecap="round"/></svg>
-    <div class="hero-main glass spot reveal">
-      <div class="status-row"><div class="status based"><svg class="flag" viewBox="0 0 28 11" aria-hidden="true"><rect width="28" height="11" fill="#8A1538"/><polygon fill="#fff" points="0,0 8,0 11,0.611 8,1.222 11,1.833 8,2.444 11,3.056 8,3.667 11,4.278 8,4.889 11,5.500 8,6.111 11,6.722 8,7.333 11,7.944 8,8.556 11,9.167 8,9.778 11,10.389 8,11.000 0,11"/></svg>Doha, Qatar</div></div>
-      <h1><span class="split">Ali Al Qahtani</span></h1>
-      <p class="role sweep"><span class="grad">IT Project Manager for national government platforms.</span></p>
-      <p class="lead">I run the programme that Qatar's government entities use to send each other official letters.</p>
-      <div class="cta">
-        <a href="#work" class="btn btn-primary">See my work
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="#library" class="btn btn-glass">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>
-          Browse the library</a>
+<section id="home" class="hero">
+  <canvas id="glass" aria-hidden="true"></canvas>
+  <button id="envelope" aria-label="Open the envelope" aria-pressed="false"></button>
+  <div class="wrap hero-in">
+    <h1 id="name"><span>Ali Al</span> <span>Qahtani</span></h1>
+    <div class="hero-foot">
+      <div class="intro">
+        <p>I manage the platforms Qatar's government uses to send official letters.</p>
+        <div class="row"><a class="btn solid" href="#work">See my work</a><a class="btn glass dark" href="https://www.linkedin.com/in/ali-qht/" target="_blank" rel="noopener">LinkedIn</a></div>
       </div>
+      <div class="id glass dark"><img src="assets/avatar.webp" alt="Portrait of Ali Al Qahtani" width="64" height="64"><p><b>IT Project Manager</b>Ministry of Communications and Information Technology, Doha</p></div>
     </div>
+  </div>
+</section>
 
-    <div class="hero-card glass reveal">
-      <div class="hero-photo">
-        <img class="scene" src="assets/harbor.webp" alt="Illustration of dhows in Doha harbour with the city skyline">
-        <div class="portrait">
-          <img src="assets/avatar.webp" alt="Ali Al Qahtani">
-        </div>
-      </div>
-      <div class="hero-id glass">
-        <div><strong>IT Project Manager</strong><small>Ministry of Communications and Information Technology</small></div>
-        <a class="li-btn" href="https://www.linkedin.com/in/ali-qht/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
-      </div>
-      <div class="stats">
-        <div class="stat"><b id="yearsAt" data-since="2024-07">0</b><span>Years at MCIT</span></div>
-        <div class="stat"><b>1st</b><span>Class Honours</span></div>
-        <div class="stat"><b data-count="10">0</b><span>Certifications</span></div>
-      </div>
+<section id="work" class="band saw on-light" style="--above:var(--maroon)">
+  <div class="wrap">
+    <div class="split"><h2>I help government entities write to each other</h2>
+    <p class="lead">Morasalat and Tawasol are Qatar's national platforms for official letters between government entities. I'm the project manager. I bring new entities on board and make sure what gets delivered works.</p></div>
+
+    <div class="town" id="town">
+      <svg id="scene" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" role="group" aria-label="Six buildings by the water. Choose one to send a letter."></svg>
+      <p class="hub glass" id="hub"><b>Morasalat and Tawasol</b><span id="hubsay" aria-live="polite">Tap a building to send a letter</span></p>
     </div>
-  </section>
+    <p class="fine">A simplified picture. The real one has more meetings.</p>
 
-  <!-- ============ LIBRARY ============ -->
-  <section id="library">
-    <div class="lib-head reveal">
-      <div>
-        <div class="eyebrow">Library</div>
-        <h2 class="title">Free templates</h2>
-        <p class="sub">Spreadsheets and write-ups I've built for myself, cleaned up so anyone can use them.</p>
-      </div>
-      <div class="seg glass" id="seg">
-        <span class="knob" id="knob"></span>
-        <button class="on" data-filter="all">All</button>
-        <button data-filter="template">Templates</button>
-        <button data-filter="guide">Guides</button>
-      </div>
+    <div class="job">
+      <div class="where"><h3>IT Project Manager</h3><p>Ministry of Communications and Information Technology, Qatar<br>July 2024 to present<br><small>Official title: Systems and Applications Programmer</small></p></div>
+      <dl>
+        <div><dt>Onboarding</dt><dd>I lead government entities onto the platforms, across every integration model we support.</dd></div>
+        <div><dt>Delivery</dt><dd>I hold acceptance authority under the program's framework agreement and run service reviews with the implementation partner.</dd></div>
+        <div><dt>Procurement</dt><dd>I manage national Requests for Proposal from requirements through vendor evaluation to procurement.</dd></div>
+        <div><dt>Infrastructure</dt><dd>I tracked milestones, risks and executive reporting for projects such as the SMS Gateway upgrades, and coordinated between agencies on the Government Data Exchange to resolve API and data throughput issues.</dd></div>
+      </dl>
     </div>
-    <div class="lib-grid" id="libGrid"></div>
-  </section>
-
-  <!-- ============ WORK ============ -->
-  <section id="work">
-    <div class="reveal" style="margin-bottom:28px">
-      <div class="eyebrow">Work</div>
-      <h2 class="title">Experience &amp; education</h2>
+    <div class="job school">
+      <div class="where"><h3>First Class Honours</h3><p>Liverpool John Moores University<br>September 2020 to July 2024</p></div>
+      <p class="degree">Bachelor of Science in Computer Science, finished with a 20,000-word dissertation on artificial intelligence and user experience.</p>
     </div>
+  </div>
+</section>
 
-    <div class="bento">
-      <article class="card glass spot span-4 reveal">
-        <div class="when">Jul 2024 — Present</div>
-        <h3 style="margin-top:8px">IT Project Manager</h3>
-        <div style="color:var(--faint);font-size:.8rem;margin-top:2px">Official title: Systems and Applications Programmer</div>
-        <div class="org">Ministry of Communications and Information Technology</div>
-        <ul>
-          <li>Project manager for Qatar's national government-to-government correspondence programme (Morasalat and Tawasol). I lead entity onboarding across all integration models, hold delivery acceptance authority under the programme's framework agreement, and run service reviews with the implementation partner.</li>
-          <li>Manage national Requests for Proposal end to end: requirements, vendor evaluation and procurement.</li>
-          <li>Coordinate stakeholders across ministries and external delivery partners.</li>
-          <li>Tracked milestones, risks and executive reporting for national infrastructure projects, including SMS Gateway upgrades. Coordinated inter-agency meetings for the Government Data Exchange and resolved API and data throughput issues across server environments.</li>
-        </ul>
-      </article>
-
-      <article class="card glass spot span-2 honours reveal">
-        <div class="when">Sep 2020 — Jul 2024</div>
-        <div>
-          <div class="big-num grad">1st</div>
-          <div style="font-weight:600;margin-top:6px">Class Honours</div>
-        </div>
-        <div>
-          <h3 style="font-size:1rem">Bachelor of Science in Computer Science</h3>
-          <div style="color:var(--muted);font-size:.88rem">Liverpool John Moores University</div>
-        </div>
-      </article>
-
-      <article class="card glass spot span-6 reveal">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap">
-          <div class="when">Licenses &amp; certifications</div>
-          <span class="chip">10 total</span>
-        </div>
-        <div class="certs cert-grid" style="margin-top:14px">
-          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#ffcc6b,#ff8a3d)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Self-Management and Work Organization</b><span>Civil Service and Government Development Bureau · Nov 2026</span></div></div>
-          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#6cb4ff,#2f6bff)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M6 12l3-3 2 2 4-4"/></svg></div><div><b>Information Technology Service Management and Monitoring Tools</b><span>Qatar Digital Academy · Jun 2026</span></div></div>
-          <div class="cert"><div class="g"><svg viewBox="0 0 24 24"><path fill="#F25022" d="M2 2h9.5v9.5H2z"/><path fill="#7FBA00" d="M12.5 2H22v9.5h-9.5z"/><path fill="#00A4EF" d="M2 12.5h9.5V22H2z"/><path fill="#FFB900" d="M12.5 12.5H22V22h-9.5z"/></svg></div><div><b>Microsoft Copilot Studio: Create Agents (PL-7008)</b><span>TeKnowledge · Jun 2026</span></div></div>
-          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#b693ff,#6b4dff)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div><div><b>Operations Core Processes</b><span>Qatar Digital Academy · Jun 2026</span></div></div>
-          <div class="cert"><div class="g"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.4-.2-2H12v3.8h6c-.1 1-.8 2.5-2.3 3.5l3.6 2.8c2.1-2 3.3-4.9 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-.9.6-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5l-3.7 2.9C3.9 20.6 7.6 23 12 23z"/><path fill="#FBBC05" d="M5.8 14.1c-.2-.6-.4-1.3-.4-2.1s.1-1.4.3-2.1L2 7.1C1.4 8.6 1 10.3 1 12s.4 3.4 1.1 4.9l3.7-2.8z"/><path fill="#EA4335" d="M12 5.4c2 0 3.4.9 4.2 1.6l3.1-3C17.5 2.1 15 1 12 1 7.6 1 3.9 3.4 2.1 7.1l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div><div><b>Foundations of User Experience Design</b><span>Google · Mar 2026</span></div></div>
-          <div class="cert"><div class="g"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.4-.2-2H12v3.8h6c-.1 1-.8 2.5-2.3 3.5l3.6 2.8c2.1-2 3.3-4.9 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-.9.6-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5l-3.7 2.9C3.9 20.6 7.6 23 12 23z"/><path fill="#FBBC05" d="M5.8 14.1c-.2-.6-.4-1.3-.4-2.1s.1-1.4.3-2.1L2 7.1C1.4 8.6 1 10.3 1 12s.4 3.4 1.1 4.9l3.7-2.8z"/><path fill="#EA4335" d="M12 5.4c2 0 3.4.9 4.2 1.6l3.1-3C17.5 2.1 15 1 12 1 7.6 1 3.9 3.4 2.1 7.1l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div><div><b>Foundations of Project Management</b><span>Google · Jan 2026</span></div></div>
-          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#ff8bbd,#ff4f7f)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div><b>Introduction to Project Management</b><span>Civil Service and Government Development Bureau · Oct 2025</span></div></div>
-          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#6cb4ff,#2f6bff)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><div><b>Graduate Development Program — Ireland</b><span>MCIT with Google · Nov 2024</span></div></div>
-          <div class="cert"><div class="g"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.4-.2-2H12v3.8h6c-.1 1-.8 2.5-2.3 3.5l3.6 2.8c2.1-2 3.3-4.9 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-.9.6-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5l-3.7 2.9C3.9 20.6 7.6 23 12 23z"/><path fill="#FBBC05" d="M5.8 14.1c-.2-.6-.4-1.3-.4-2.1s.1-1.4.3-2.1L2 7.1C1.4 8.6 1 10.3 1 12s.4 3.4 1.1 4.9l3.7-2.8z"/><path fill="#EA4335" d="M12 5.4c2 0 3.4.9 4.2 1.6l3.1-3C17.5 2.1 15 1 12 1 7.6 1 3.9 3.4 2.1 7.1l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4z"/></svg></div><div><b>Google Cloud Certified Cloud Digital Leader</b><span>Google · Oct 2024</span></div></div>
-          <div class="cert"><div class="g" style="background:linear-gradient(160deg,#5ef0d2,#14a88f)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg></div><div><b>Soft Skills and AI Integration for the Digital Age</b><span>Qatar Skills Training Centre · Aug 2024</span></div></div>
-        </div>
-      </article>
-
-      <article class="card glass spot span-6 reveal" style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
-        <div style="max-width:640px">
-          <div class="when">Senior project · 2023 — 2024</div>
-          <h3 style="margin-top:6px">AI-Powered Journal App</h3>
-          <p style="color:var(--muted);font-size:.9rem;margin-top:6px">A full-stack journaling app where diary entries are saved to a calendar, so each day has its own page to write in and look back on.</p>
-          <ul style="margin-top:14px">
-            <li>Integrated the ChatGPT API to bring AI-driven features into the writing experience.</li>
-            <li>Used the Pinecone API, a vector database, to store and work with journal entries.</li>
-            <li>Built on MongoDB, Express, React and Node.js.</li>
-            <li>Backed by a 20,000-word dissertation on artificial intelligence and user experience.</li>
-          </ul>
-        </div>
-        <div class="tags"><span class="chip">ChatGPT API</span><span class="chip">Pinecone</span><span class="chip">MongoDB</span><span class="chip">Express</span><span class="chip">React</span><span class="chip">Node.js</span></div>
-      </article>
+<section id="projects" class="band saw journal" style="--above:#fff">
+  <div class="wrap j-grid">
+    <div>
+      <h2>A diary that lives in a calendar</h2>
+      <p class="lead">My final-year project. Every day gets its own page to write in and look back on, and artificial intelligence helps with the writing.</p>
+      <p>I built it with MongoDB, Express, React and Node.js. The ChatGPT API powers the writing features, and Pinecone, a vector database, stores the entries.</p>
     </div>
-  </section>
+    <div class="diary glass dark" id="diary">
+      <div class="days" id="days" role="group" aria-label="Pick a day to open its page"></div>
+      <div class="page" id="page" aria-hidden="true"><b id="pageday">12</b><svg viewBox="0 0 260 150" id="ink"></svg></div>
+    </div>
+  </div>
+</section>
 
-  <!-- ============ ABOUT ============ -->
-  <section id="about">
-    <div class="reveal" style="margin-bottom:28px">
-      <h2 class="title">About</h2>
-    </div>
-    <div class="about">
-      <div class="card glass spot reveal">
-        <p>I'm a Computer Science graduate from Liverpool John Moores University, working at the Ministry of Communications and Information Technology in Qatar. I turn technical requirements into plans that government entities can act on.</p>
-        <p>Outside work, I'm into personal finance and long-term investing, motion design, and building tools that keep my life organized. This site is where I share the useful ones.</p>
-        <div class="interests">
-          <div class="interest">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>
-            <b>Investing</b><span>Long-term, data-driven</span></div>
-          <div class="interest">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3V9z"/></svg>
-            <b>Motion design</b><span>Adobe After Effects</span></div>
-          <div class="interest">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
-            <b>Reading</b><span>Financial non-fiction</span></div>
-        </div>
-      </div>
-      <div class="card glass spot reveal">
-        <div class="when" style="margin-bottom:14px">Managing</div>
-        <div class="skillset"><span class="skill">Project Coordination</span><span class="skill">Stakeholder Management</span><span class="skill">Request for Proposal Management</span><span class="skill">Risk Assessment</span><span class="skill">Data Analytics</span><span class="skill">Spreadsheets</span></div>
-        <div class="when" style="margin:26px 0 14px">Technical</div>
-        <div class="skillset"><span class="skill">Google Cloud</span><span class="skill">Generative AI</span><span class="skill">Python</span><span class="skill">JavaScript</span><span class="skill">React</span><span class="skill">Node.js</span><span class="skill">SQL</span><span class="skill">HTML / CSS</span><span class="skill">After Effects</span></div>
-        <div class="when" style="margin:26px 0 14px">Languages</div>
-        <div class="skillset"><span class="skill">Bilingual — Arabic &amp; English</span></div>
-      </div>
-    </div>
-  </section>
+<section id="templates" class="band saw on-light sheet" style="--above:var(--teal)">
+  <div class="wrap">
+    <div class="split"><h2>My finance spreadsheet, free to use</h2>
+    <div><p class="lead">I track my own money in this Excel file: budget, bank accounts, investments, debts and net worth, all summed up on one dashboard. I cleaned it up so anyone can use it.</p>
+    <div class="row"><a class="btn solid" href="finance-master-sheet.html">See how it works</a><a class="btn line" href="files/Personal-Finance-Master-Sheet-Template.xlsx" download>Download for Excel</a></div></div></div>
+    <a class="shot" id="shot" href="finance-master-sheet.html" aria-label="See how the finance spreadsheet works"><img src="assets/templates/finance-dashboard.webp" width="1859" height="703" alt="The dashboard tab: cash flow, net worth over time, budget, brokerage and digital assets, with sample numbers" loading="lazy"></a>
+    <p class="fine">The numbers in the picture are made up.</p>
+  </div>
+</section>
 
-  <!-- ============ CONTACT ============ -->
-  <section id="contact">
-    <div class="contact glass spot reveal">
-      <h2>Contact</h2>
-      <p>Questions about a template or my work? Email me.</p>
-      <div class="cta">
-        <a class="btn btn-primary" href="mailto:ali.qahtani@proton.me">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></svg>
-          Email me</a>
-        <a class="btn btn-glass" href="https://www.linkedin.com/in/ali-qht/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-          LinkedIn</a>
-      </div>
+<section id="about" class="band saw on-light about" style="--above:var(--pearl)">
+  <div class="wrap">
+    <div class="me">
+      <img src="assets/avatar.webp" alt="" width="640" height="640" loading="lazy">
+      <div><h2>Computer scientist by degree, organizer by habit</h2>
+      <p class="lead">I have a Computer Science degree from Liverpool John Moores University and a job in the middle of technology and people. I turn technical requirements into plans that government entities can act on.</p>
+      <p>Outside work I invest for the long term, make motion graphics in Adobe After Effects, read financial non-fiction and build tools that keep my life organized. I speak Arabic and English.</p></div>
     </div>
-  </section>
+    <div class="skills">
+      <div><h3>What I do at work</h3><p>Project coordination, stakeholder management, Request for Proposal management, risk assessment, data analytics and spreadsheets.</p></div>
+      <div><h3>What I can work with</h3><p>Google Cloud, generative AI, Python, JavaScript, React, Node.js, SQL, HTML, CSS and After Effects.</p></div>
+    </div>
+    <h3 class="ch">Certifications</h3>
+    <ul class="certs">
+      <li><b>Self-Management and Work Organization</b><span>Civil Service and Government Development Bureau</span><time>Nov 2026</time></li>
+      <li><b>Information Technology Service Management and Monitoring Tools</b><span>Qatar Digital Academy</span><time>Jun 2026</time></li>
+      <li><b>Microsoft Copilot Studio: Create Agents (PL-7008)</b><span>TeKnowledge</span><time>Jun 2026</time></li>
+      <li><b>Operations Core Processes</b><span>Qatar Digital Academy</span><time>Jun 2026</time></li>
+      <li><b>Foundations of User Experience Design</b><span>Google</span><time>Mar 2026</time></li>
+      <li><b>Foundations of Project Management</b><span>Google</span><time>Jan 2026</time></li>
+      <li><b>Introduction to Project Management</b><span>Civil Service and Government Development Bureau</span><time>Oct 2025</time></li>
+      <li><b>Graduate Development Program, Ireland</b><span>MCIT with Google</span><time>Nov 2024</time></li>
+      <li><b>Google Cloud Certified Cloud Digital Leader</b><span>Google</span><time>Oct 2024</time></li>
+      <li><b>Soft Skills and AI Integration for the Digital Age</b><span>Qatar Skills Training Centre</span><time>Aug 2024</time></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="band saw contact" style="--above:#fff">
+  <div class="wrap">
+    <svg class="mark" viewBox="0 0 540 340" aria-hidden="true"><circle cx="120" cy="170" r="112"/><circle cx="120" cy="170" r="84"/><text x="120" y="182">Doha</text><path d="M200 110q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0"/><path d="M200 140q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0"/><path d="M200 170q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0"/><path d="M200 200q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0"/><path d="M200 230q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0q28 16 56 0q28 -16 56 0"/></svg>
+    <h2>Send me a letter. Email is fine too.</h2>
+    <div class="mail glass dark"><a href="mailto:ali.qahtani@proton.me">ali.qahtani@proton.me</a><button class="btn solid" id="copy">Copy email</button></div>
+    <p>Or find me on <a href="https://www.linkedin.com/in/ali-qht/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  </div>
+</section>
 </main>
 
-<footer>© <span id="year"></span> Ali Al Qahtani · Doha, Qatar</footer>
+<footer><div class="wrap"><span>Ali Al Qahtani, Doha, Qatar</span><span id="year"></span></div></footer>
 
-<!-- Mobile dock -->
-<nav class="dock glass" id="dock" aria-label="Sections">
-  <span class="tab-pill" id="tabPill"></span>
-  <a href="#home" data-nav="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.2 12 3.5l8.5 6.7V20a1 1 0 0 1-1 1H15v-6h-6v6H4.5a1 1 0 0 1-1-1z"/></svg>Home</a>
-  <a href="#library" data-nav="library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Library</a>
-  <a href="#work" data-nav="work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="13.5" rx="2.5"/><path d="M16 7V5.5A2.5 2.5 0 0 0 13.5 3h-3A2.5 2.5 0 0 0 8 5.5V7"/></svg>Work</a>
-  <a href="#about" data-nav="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.6-3.8 3.8-6 7.5-6s6.9 2.2 7.5 6z"/></svg>About</a>
-  <a href="#contact" data-nav="contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Contact</a>
-</nav>
-
-<script>
-/* =====================================================
-   LIBRARY — edit this list to add your files.
-   type:   "template" or "guide"
-   page:   a page about the item, e.g. "finance-master-sheet.html" (opens the page)
-   file:   path to the file in your repo, e.g. "files/net-worth.xlsx"
-           (leave as "" to show "Coming soon")
-   format: shown on the card, e.g. "Excel", "PDF", "Google Sheets"
-   color:  "blue" | "amber" | "violet" | "teal" | "pink"
-   icon:   "sheet" | "plane" | "book" | "chart" | "check"
-   ===================================================== */
-const LIBRARY = [
-  { type:"template", title:"Personal Finance Master Sheet", desc:"Budget, bank accounts, investments, assets, debts and net worth in one file, with a dashboard that turns it all into charts.", format:"Excel", page:"finance-master-sheet.html", color:"blue", icon:"chart" },
-  { type:"template", title:"Travel Planner", desc:"One sheet per city: places to visit, categories and estimated costs, so a whole trip fits on one screen.", format:"Excel", file:"", color:"amber", icon:"plane" },
-  { type:"guide", title:"Investing for Beginners in the Gulf", desc:"How I think about long-term investing, dollar-cost averaging and staying consistent.", format:"Guide", file:"", color:"violet", icon:"book" },
-  { type:"guide", title:"Project Management Basics", desc:"The essentials I've learned running projects: milestones, stakeholders and reporting.", format:"Guide", file:"", color:"pink", icon:"check" },
-];
-
-const ICONS = {
-  sheet:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/>',
-  plane:'<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
-  book:'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',
-  chart:'<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/>',
-  check:'<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>'
-};
-const COLORS = { blue:"i-home", amber:"i-lib", violet:"i-work", teal:"i-about", pink:"i-contact" };
-
-const grid = document.getElementById("libGrid");
-grid.innerHTML = LIBRARY.map(it => {
-  const ready = !!(it.file || it.page);
-  const href = it.page || it.file;
-  return `<article class="item glass spot reveal" data-type="${it.type}">
-    <div class="top">
-      <div class="app-ico ${COLORS[it.color]||"i-home"}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[it.icon]||ICONS.sheet}</svg></div>
-      <span class="chip ${ready?"":"soon"}">${ready ? (it.type==="guide"?"Guide":"Template") : "Coming soon"}</span>
-    </div>
-    <h3>${it.title}</h3>
-    <p>${it.desc}</p>
-    <div class="meta"><span>${it.format}</span>
-      <a class="dl" href="${ready?href:"#"}" ${ready ? (it.page ? "" : "download") : 'aria-disabled="true"'}>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
-        ${ready ? (it.page ? "View" : (it.type==="guide"?"Open":"Download")) : "Soon"}</a>
-    </div>
-  </article>`;
-}).join("");
-
-/* Segmented filter */
-const seg = document.getElementById("seg"), knob = document.getElementById("knob");
-const segBtns = [...seg.querySelectorAll("button")];
-function placeKnob(b){ knob.style.setProperty("--i", segBtns.indexOf(b)); }
-segBtns.forEach(b => b.addEventListener("click", () => {
-  segBtns.forEach(x => x.classList.remove("on")); b.classList.add("on"); placeKnob(b);
-  const f = b.dataset.filter;
-  grid.querySelectorAll(".item").forEach(card => card.classList.toggle("hide", f!=="all" && card.dataset.type!==f));
-}));
-
-/* Reveal on scroll */
-const io = new IntersectionObserver(entries => entries.forEach(e => {
-  if (e.isIntersecting){ const t = e.target; t.classList.add("in"); io.unobserve(t); setTimeout(() => { t.style.transitionDelay = ""; }, 1300); }
-}), { threshold:.12, rootMargin:"0px 0px -40px 0px" });
-document.querySelectorAll(".reveal").forEach((el,i) => { el.style.transitionDelay = (i%3)*80+"ms"; io.observe(el); });
-
-/* Years at MCIT, counted the way LinkedIn does (start month included) */
-(() => {
-  const el = document.getElementById("yearsAt"); const [y,m] = el.dataset.since.split("-").map(Number);
-  const now = new Date(); const months = (now.getFullYear()-y)*12 + (now.getMonth()+1-m) + 1;
-  const target = Math.floor(months/12*10)/10; let v = 0;
-  const tick = () => { v = Math.min(target, +(v+0.1).toFixed(1)); el.textContent = v.toFixed(1); if (v < target) setTimeout(tick, 900/(target*10)); };
-  el.textContent = "0.0"; setTimeout(tick, 700);
-})();
-
-/* Count-up stats */
-document.querySelectorAll("[data-count]").forEach(el => {
-  const target = +el.dataset.count; let n = 0;
-  const step = () => { n++; el.textContent = n; if (n < target) setTimeout(step, Math.max(60, 900/target)); };
-  setTimeout(step, 700);
-});
-
-/* Cursor spotlight on glass cards */
-document.addEventListener("pointermove", e => {
-  const card = e.target.closest(".spot"); if (!card) return;
-  const r = card.getBoundingClientRect();
-  card.style.setProperty("--mx", (e.clientX-r.left)+"px");
-  card.style.setProperty("--my", (e.clientY-r.top)+"px");
-});
-
-/* Scroll spy for top nav + dock */
-const pill = document.getElementById("pill");
-const topLinks = [...document.querySelectorAll(".topnav a:not(.brand)")];
-const dockLinks = [...document.querySelectorAll(".dock a")];
-function setActive(id){
-  topLinks.forEach(a => a.classList.toggle("active", a.dataset.nav===id));
-  dockLinks.forEach(a => a.classList.toggle("active", a.dataset.nav===id));
-  const di = dockLinks.findIndex(a => a.dataset.nav===id); if (di > -1) document.getElementById("tabPill").style.setProperty("--i", di);
-  const a = topLinks.find(x => x.dataset.nav===id);
-  if (a){ pill.style.left = a.offsetLeft+"px"; pill.style.width = a.offsetWidth+"px"; }
-}
-const sections = ["home","library","work","about","contact"].map(id => document.getElementById(id));
-function spy(){
-  const y = window.scrollY + window.innerHeight*.35;
-  let cur = "home";
-  sections.forEach(s => { if (s.offsetTop <= y) cur = s.id; });
-  if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) cur = "contact";
-  setActive(cur);
-}
-window.addEventListener("scroll", spy, { passive:true });
-window.addEventListener("resize", () => { spy(); placeKnob(seg.querySelector(".on")); });
-window.addEventListener("load", () => { spy(); placeKnob(seg.querySelector(".on")); });
-document.fonts && document.fonts.ready.then(() => { spy(); placeKnob(seg.querySelector(".on")); });
-
-
-/* ============ MICRO-ANIMATIONS ============ */
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const finePointer = matchMedia("(hover: hover) and (pointer: fine)").matches;
-
-/* Headline: words rise in one by one */
-document.querySelectorAll(".hero h1 .split").forEach(el => {
-  el.innerHTML = el.textContent.split(" ").map((w,i) => `<span class="w" style="animation-delay:${120+i*110}ms">${w}</span>`).join(" ");
-});
-
-/* Section titles: letters cascade in when scrolled into view */
-document.querySelectorAll("h2.title").forEach(h => {
-  let i = 0;
-  h.innerHTML = h.textContent.split(" ").map(word =>
-    `<span class="wd">${[...word].map(c => `<span class="ch" style="transition-delay:${(i++)*22}ms">${c}</span>`).join("")}</span>`
-  ).join(" ");
-  h.setAttribute("aria-label", h.textContent);
-});
-
-/* Scroll progress line */
-const prog = document.getElementById("progress");
-const setProg = () => {
-  const max = document.documentElement.scrollHeight - innerHeight;
-  prog.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
-};
-addEventListener("scroll", setProg, { passive:true }); setProg();
-
-if (!reduce && finePointer) {
-  /* 3D tilt toward the cursor */
-  document.querySelectorAll(".card.glass, .item, .hero-main, .hero-card").forEach(el => {
-    el.classList.add("tilt");
-    const lift = el.classList.contains("item") ? " translateY(-6px)" : "";
-    el.addEventListener("pointermove", e => {
-      if (!el.classList.contains("in")) return;
-      const r = el.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-      const max = r.width > 600 ? 2.5 : 5;
-      el.classList.add("tilting");
-      el.style.transform = `perspective(1000px) rotateX(${(-y*max).toFixed(2)}deg) rotateY(${(x*max).toFixed(2)}deg)${lift}`;
-    });
-    el.addEventListener("pointerleave", () => { el.classList.remove("tilting"); el.style.transform = ""; });
-  });
-
-  /* Magnetic buttons */
-  document.querySelectorAll(".btn, .dl").forEach(b => {
-    b.classList.add("mag");
-    b.addEventListener("pointermove", e => {
-      const r = b.getBoundingClientRect();
-      const x = e.clientX - r.left - r.width/2, y = e.clientY - r.top - r.height/2;
-      b.style.transform = `translate(${x*.18}px, ${y*.28}px)`;
-    });
-    b.addEventListener("pointerleave", () => { b.style.transform = ""; });
-  });
-}
-
-
-
-document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-<script type="module" src="assets/city.js?v=2"></script>
+<script src="assets/letters/home.js" defer></script>
+<script type="module" src="assets/letters/envelope.js"></script>
 </body>
 </html>
